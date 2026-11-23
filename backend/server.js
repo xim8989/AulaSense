@@ -2,11 +2,12 @@
 //
 // ==========================================
 // AULASENSE - BACKEND NODE.JS
-// CON RECOMENDACIONES PERSONALIZADAS
+// MEDICIONES, HISTORIAL, RECOMENDACIONES
+// Y ANALISIS DE TENDENCIAS
 // ==========================================
 //
 
-// LIBRERÍAS
+// LIBRERIAS
 const express = require('express');
 const cors = require('cors');
 const fs = require('fs');
@@ -17,8 +18,11 @@ require('dotenv').config();
 // MOTOR DE RECOMENDACIONES
 const { analizarAmbiente } = require('./recomendaciones');
 
+// ANALIZADOR DE TENDENCIAS
+const { analizarTendencias } = require('./analisis_tendencias');
+
 // ==========================================
-// CONFIGURACIÓN DEL SERVIDOR
+// CONFIGURACION DEL SERVIDOR
 // ==========================================
 
 const app = express();
@@ -90,7 +94,7 @@ function guardarHistorial(historial) {
 }
 
 // ==========================================
-// MEDICIONES DE DEMOSTRACIÓN
+// MEDICIONES DE DEMOSTRACION
 // ==========================================
 
 let mediciones = {
@@ -165,7 +169,8 @@ app.get('/', (req, res) => {
     aplicacion: 'AulaSense',
     mensaje: 'Backend funcionando correctamente',
     estado: 'activo',
-    recomendaciones: 'habilitadas'
+    recomendaciones: 'habilitadas',
+    tendencias: 'habilitadas'
   });
 });
 
@@ -243,7 +248,7 @@ app.get('/api/historial/:zona', (req, res) => {
 });
 
 // ==========================================
-// CONSULTAR UNA ZONA ESPECÍFICA
+// CONSULTAR UNA ZONA ESPECIFICA
 // ==========================================
 
 app.get('/api/mediciones/:zona', (req, res) => {
@@ -269,7 +274,7 @@ app.get('/api/mediciones/:zona', (req, res) => {
 // RECIBIR Y GUARDAR MEDICIONES
 // ==========================================
 
-// En el futuro, esta ruta podrá recibir
+// En el futuro, esta ruta podra recibir
 // mediciones provenientes del Particle Photon.
 
 app.post('/api/mediciones', (req, res) => {
@@ -308,7 +313,7 @@ app.post('/api/mediciones', (req, res) => {
     });
   }
 
-  // Crear medición
+  // Crear medicion
   const nuevaMedicion = {
     zona: codigo,
     temperatura,
@@ -336,7 +341,7 @@ app.post('/api/mediciones', (req, res) => {
     });
   }
 
-  // Actualizar última medición
+  // Actualizar ultima medicion
   mediciones[codigo] = {
     temperatura: nuevaMedicion.temperatura,
     humedad: nuevaMedicion.humedad,
@@ -357,7 +362,7 @@ app.post('/api/mediciones', (req, res) => {
 });
 
 // ==========================================
-// RECOMENDACIONES INTELIGENTES POR SALÓN
+// RECOMENDACIONES INTELIGENTES POR SALON
 // ==========================================
 
 app.get('/api/ia/recomendaciones/:zona', (req, res) => {
@@ -365,7 +370,6 @@ app.get('/api/ia/recomendaciones/:zona', (req, res) => {
     req.params.zona
   ).toUpperCase();
 
-  // Validar que exista el salón
   if (
     !Object.prototype.hasOwnProperty.call(mediciones, zona)
   ) {
@@ -375,23 +379,19 @@ app.get('/api/ia/recomendaciones/:zona', (req, res) => {
   }
 
   try {
-    // Obtener medición actual
     const medicion = mediciones[zona];
 
-    // Obtener actividad seleccionada
     const actividad =
       typeof req.query.actividad === 'string'
         ? req.query.actividad
         : 'general';
 
-    // Generar recomendaciones personalizadas
     const resultado = analizarAmbiente(
       zona,
       medicion,
       actividad
     );
 
-    // Devolver análisis
     res.json(resultado);
 
   } catch (error) {
@@ -414,7 +414,6 @@ app.get('/api/ia/recomendaciones', (req, res) => {
   try {
     const resultados = {};
 
-    // Una misma actividad para las tres zonas
     const actividad =
       typeof req.query.actividad === 'string'
         ? req.query.actividad
@@ -449,6 +448,53 @@ app.get('/api/ia/recomendaciones', (req, res) => {
 });
 
 // ==========================================
+// NUEVO: ANALISIS DE TENDENCIAS POR ZONA
+// ==========================================
+
+// Consulta las ultimas mediciones almacenadas
+// y detecta aumentos, disminuciones o estabilidad
+// en temperatura, humedad e iluminacion.
+
+app.get('/api/ia/tendencias/:zona', (req, res) => {
+  const zona = String(
+    req.params.zona || ''
+  ).toUpperCase();
+
+  // Validar zona
+  if (
+    !Object.prototype.hasOwnProperty.call(mediciones, zona)
+  ) {
+    return res.status(404).json({
+      error: 'Zona no encontrada. Utiliza C, S1 o S2.'
+    });
+  }
+
+  try {
+    // Obtener el historial completo
+    const historial = leerHistorial();
+
+    // Analizar los registros de la zona
+    const resultado = analizarTendencias(
+      zona,
+      historial
+    );
+
+    // Devolver las tendencias
+    res.json(resultado);
+
+  } catch (error) {
+    console.error(
+      'Error al analizar tendencias:',
+      error.message
+    );
+
+    res.status(500).json({
+      error: 'No se pudo generar el análisis de tendencias.'
+    });
+  }
+});
+
+// ==========================================
 // INICIAR SERVIDOR
 // ==========================================
 
@@ -460,5 +506,6 @@ app.listen(PORT, () => {
   console.log(`API disponible en http://localhost:${PORT}`);
   console.log('Historial de mediciones habilitado');
   console.log('Recomendaciones inteligentes habilitadas');
+  console.log('Análisis de tendencias habilitado');
   console.log('====================================');
 });

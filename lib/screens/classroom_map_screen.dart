@@ -22,6 +22,8 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
   static const Color morado = Color(0xFF9333EA);
   static const Color moradoClaro = Color(0xFFB366FF);
 
+  static const double anchoMaximoMapa = 650.0;
+
   final SensorService _servicio = SensorService();
   final Map<String, SensorReading> _lecturas = {};
 
@@ -34,8 +36,6 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
   bool cargando = true;
   String? error;
 
-  // Ubicación de los íconos originales en la imagen.
-  // Coordenadas proporcionales al ancho y alto del mapa.
   final Map<String, Offset> posiciones = {
     'S1': const Offset(0.50, 0.12),
     'S2': const Offset(0.20, 0.52),
@@ -101,7 +101,7 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
   }
 
   // =========================================
-  // ESTADO DE CADA SENSOR
+  // ESTADO DE LOS SENSORES
   // =========================================
 
   Color colorSensor(String codigo) {
@@ -227,7 +227,6 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
       child: Stack(
         alignment: Alignment.center,
         children: [
-          // Fondo que tapa el ícono original del PNG.
           Container(
             width: tamano * 0.94,
             height: tamano * 0.94,
@@ -241,7 +240,6 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
             ),
           ),
 
-          // Anillo luminoso animado.
           Container(
             width: tamano * (0.55 + progreso * 0.43),
             height: tamano * (0.55 + progreso * 0.43),
@@ -256,7 +254,6 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
             ),
           ),
 
-          // Ícono principal.
           Container(
             width: tamano * 0.68,
             height: tamano * 0.68,
@@ -284,7 +281,6 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
             ),
           ),
 
-          // Nombre del salón.
           Positioned(
             top: 0,
             child: Container(
@@ -316,128 +312,105 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
   }
 
   // =========================================
-  // MAPA 3D
+  // MAPA 3D CENTRADO
   // =========================================
 
   Widget mapa3D() {
     return LayoutBuilder(
       builder: (context, constraints) {
-        final ancho = constraints.maxWidth;
+        final ancho = math.min(
+          constraints.maxWidth,
+          anchoMaximoMapa,
+        );
 
         const proporcion = 1199 / 645;
         final alto = ancho / proporcion;
 
-        return Container(
-          width: ancho,
-          height: alto,
-          decoration: BoxDecoration(
-            color: tarjeta,
-            borderRadius: BorderRadius.circular(18),
-            border: Border.all(
-              color: moradoClaro.withValues(alpha: 0.4),
-            ),
-          ),
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(17),
-            child: Stack(
-              children: [
-                // Imagen 3D del edificio.
-                Positioned.fill(
-                  child: Image.asset(
-                    'assets/images/aulasense_edificio_solo.png',
-                    fit: BoxFit.fill,
-                    errorBuilder: (context, error, stackTrace) {
-                      return Container(
-                        color: tarjeta,
-                        alignment: Alignment.center,
-                        child: const Text(
-                          'No se encontró la imagen 3D.\n'
-                          'Revisa assets/images.',
-                          textAlign: TextAlign.center,
-                          style: TextStyle(color: Colors.white),
-                        ),
-                      );
-                    },
-                  ),
+        return Align(
+          alignment: Alignment.center,
+          child: SizedBox(
+            width: ancho,
+            height: alto,
+            child: Container(
+              decoration: BoxDecoration(
+                color: tarjeta,
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(
+                  color: moradoClaro.withValues(alpha: 0.4),
                 ),
-
-                // Primer piso: pendiente de imagen propia.
-                if (pisoSeleccionado == 1)
-                  Positioned.fill(
-                    child: Container(
-                      color: fondo.withValues(alpha: 0.80),
-                      child: Center(
-                        child: Container(
-                          padding: const EdgeInsets.all(20),
-                          decoration: BoxDecoration(
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(17),
+                child: Stack(
+                  children: [
+                    // Imagen original del edificio.
+                    // Se muestra completa en ambos pisos.
+                    Positioned.fill(
+                      child: Image.asset(
+                        'assets/images/aulasense_edificio_solo.png',
+                        fit: BoxFit.fill,
+                        errorBuilder: (
+                          context,
+                          error,
+                          stackTrace,
+                        ) {
+                          return Container(
                             color: tarjeta,
-                            borderRadius: BorderRadius.circular(15),
-                          ),
-                          child: const Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Icon(
-                                Icons.apartment,
-                                color: moradoClaro,
-                                size: 40,
+                            alignment: Alignment.center,
+                            child: const Text(
+                              'No se encontró la imagen 3D.\n'
+                              'Revisa assets/images.',
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                color: Colors.white,
                               ),
-                              SizedBox(height: 12),
-                              Text(
-                                'Primer piso',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 22,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                              SizedBox(height: 8),
-                              Text(
-                                'Vista 3D del primer piso pendiente.\n'
-                                'Los sensores actuales están arriba.',
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                  color: Colors.white70,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
+                            ),
+                          );
+                        },
                       ),
                     ),
-                  ),
 
-                // Sensores interactivos del segundo piso.
-                if (pisoSeleccionado == 2)
-                  ...posiciones.entries.map((entrada) {
-                    final codigo = entrada.key;
-                    final posicion = entrada.value;
+                    // PRIMER PISO:
+                    // Solo se muestra el edificio.
+                    // No hay recuadro ni sensores interactivos.
 
-                    // Tamaño proporcional a la imagen.
-                    final tamano = math.max(44.0, ancho * 0.105);
+                    // SEGUNDO PISO:
+                    // Se muestran los tres sensores.
+                    if (pisoSeleccionado == 2)
+                      ...posiciones.entries.map((entrada) {
+                        final codigo = entrada.key;
+                        final posicion = entrada.value;
 
-                    return Positioned(
-                      left: posicion.dx * ancho - tamano / 2,
-                      top: posicion.dy * alto - tamano / 2,
-                      child: GestureDetector(
-                        behavior: HitTestBehavior.opaque,
-                        onTap: () => abrirDetalles(codigo),
-                        child: MouseRegion(
-                          cursor: SystemMouseCursors.click,
-                          child: AnimatedBuilder(
-                            animation: _animacion,
-                            builder: (context, child) {
-                              return sensorAnimado(
-                                codigo,
-                                _animacion.value,
-                                tamano,
-                              );
-                            },
+                        final tamano = math.max(
+                          44.0,
+                          ancho * 0.105,
+                        );
+
+                        return Positioned(
+                          left: posicion.dx * ancho - tamano / 2,
+                          top: posicion.dy * alto - tamano / 2,
+                          child: GestureDetector(
+                            behavior: HitTestBehavior.opaque,
+                            onTap: () => abrirDetalles(codigo),
+                            child: MouseRegion(
+                              cursor: SystemMouseCursors.click,
+                              child: AnimatedBuilder(
+                                animation: _animacion,
+                                builder: (context, child) {
+                                  return sensorAnimado(
+                                    codigo,
+                                    _animacion.value,
+                                    tamano,
+                                  );
+                                },
+                              ),
+                            ),
                           ),
-                        ),
-                      ),
-                    );
-                  }),
-              ],
+                        );
+                      }),
+                  ],
+                ),
+              ),
             ),
           ),
         );
@@ -618,6 +591,53 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
   }
 
   // =========================================
+  // INFORMACIÓN DEL PRIMER PISO
+  // =========================================
+
+  Widget informacionPrimerPiso() {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        color: tarjeta,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(
+          color: moradoClaro.withValues(alpha: 0.4),
+        ),
+      ),
+      child: const Column(
+        children: [
+          Icon(
+            Icons.apartment,
+            color: moradoClaro,
+            size: 30,
+          ),
+          SizedBox(height: 10),
+          Text(
+            'Primer piso',
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          SizedBox(height: 8),
+          Text(
+            'Esta planta no cuenta con sensores instalados. '
+            'El monitoreo ambiental de AulaSense se realiza '
+            'en los tres salones del segundo piso.',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: Colors.white70,
+              fontSize: 14,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // =========================================
   // PANTALLA PRINCIPAL
   // =========================================
 
@@ -674,11 +694,18 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
 
             const SizedBox(height: 22),
 
-            Row(
-              children: [
-                botonPiso(1),
-                botonPiso(2),
-              ],
+            Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(
+                  maxWidth: anchoMaximoMapa,
+                ),
+                child: Row(
+                  children: [
+                    botonPiso(1),
+                    botonPiso(2),
+                  ],
+                ),
+              ),
             ),
 
             const SizedBox(height: 20),
@@ -690,7 +717,8 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
             Text(
               pisoSeleccionado == 2
                   ? 'Toca un sensor para abrir los detalles del salón.'
-                  : 'Selecciona el segundo piso para ver los sensores.',
+                  : 'Vista general del edificio. '
+                    'El primer piso no tiene sensores instalados.',
               textAlign: TextAlign.center,
               style: const TextStyle(
                 color: Colors.white70,
@@ -700,35 +728,37 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
 
             const SizedBox(height: 22),
 
-            Wrap(
-              spacing: 18,
-              runSpacing: 12,
-              children: [
-                leyenda(
-                  Colors.greenAccent,
-                  'Dentro de rango',
-                ),
-                leyenda(
-                  Colors.orangeAccent,
-                  'Requiere revisión',
-                ),
-                leyenda(
-                  Colors.grey,
-                  'Sin datos',
-                ),
-              ],
-            ),
+            if (pisoSeleccionado == 2)
+              Wrap(
+                alignment: WrapAlignment.center,
+                spacing: 18,
+                runSpacing: 12,
+                children: [
+                  leyenda(
+                    Colors.greenAccent,
+                    'Dentro de rango',
+                  ),
+                  leyenda(
+                    Colors.orangeAccent,
+                    'Requiere revisión',
+                  ),
+                  leyenda(
+                    Colors.grey,
+                    'Sin datos',
+                  ),
+                ],
+              ),
 
             const SizedBox(height: 22),
 
-            if (cargando)
+            if (cargando && pisoSeleccionado == 2)
               const Center(
                 child: CircularProgressIndicator(
                   color: moradoClaro,
                 ),
               ),
 
-            if (error != null)
+            if (error != null && pisoSeleccionado == 2)
               Padding(
                 padding: const EdgeInsets.only(bottom: 15),
                 child: Text(
@@ -740,7 +770,24 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
               ),
 
             if (pisoSeleccionado == 2)
-              tarjetaInformacion(),
+              Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    maxWidth: anchoMaximoMapa,
+                  ),
+                  child: tarjetaInformacion(),
+                ),
+              ),
+
+            if (pisoSeleccionado == 1)
+              Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    maxWidth: anchoMaximoMapa,
+                  ),
+                  child: informacionPrimerPiso(),
+                ),
+              ),
 
             const SizedBox(height: 25),
 
@@ -749,6 +796,7 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
               'Las posiciones de los sensores son provisionales. '
               'Las mediciones continúan en modo demostración '
               'hasta conectar el Particle Photon.',
+              textAlign: TextAlign.center,
               style: TextStyle(
                 color: Colors.white54,
                 fontSize: 12,
