@@ -46,8 +46,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
     ProfileSettings.instance.addListener(_preferenciasActualizadas);
     _actualizarMediciones();
 
+    // ACTUALIZACIÓN AUTOMÁTICA CADA 10 SEGUNDOS
     _temporizador = Timer.periodic(
-      const Duration(seconds: 30),
+      const Duration(seconds: 10),
       (_) => _actualizarMediciones(),
     );
   }
@@ -72,9 +73,11 @@ class _DashboardScreenState extends State<DashboardScreen> {
     final s = ProfileSettings.instance;
     final activos = <String>{};
     final mensajes = <String>[];
+
     for (final codigo in s.favorites) {
       final lectura = _mediciones[codigo];
       if (lectura == null) continue;
+
       final mediciones = [
         (
           'temperatura',
@@ -98,10 +101,12 @@ class _DashboardScreenState extends State<DashboardScreen> {
           s.maxLight,
         ),
       ];
+
       for (final (nombre, habilitado, valor, minimo, maximo) in mediciones) {
         if (habilitado && (valor < minimo || valor > maximo)) {
           final clave = '$codigo:$nombre';
           activos.add(clave);
+
           if (!_avisosActivos.contains(clave)) {
             mensajes.add(
               '${ProfileSettings.zones[codigo]}: $nombre fuera de rango',
@@ -110,10 +115,13 @@ class _DashboardScreenState extends State<DashboardScreen> {
         }
       }
     }
+
     if (ModalRoute.of(context)?.isCurrent != true) return;
+
     _avisosActivos
       ..clear()
       ..addAll(activos);
+
     if (mensajes.isNotEmpty) {
       ScaffoldMessenger.of(context)
           .showSnackBar(SnackBar(content: Text(mensajes.join('\n'))));
@@ -142,6 +150,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
         _error = null;
         _cargando = false;
       });
+
       _comprobarAvisos();
     } catch (e) {
       if (!mounted) return;
@@ -158,6 +167,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   }
 
   // FORMATEAR MEDICIONES
+
   String _temperatura(String codigo) {
     final lectura = _mediciones[codigo];
 
@@ -183,6 +193,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   }
 
   // NAVEGACIÓN
+
   void _abrirZonas() {
     Navigator.push(
       context,
@@ -205,6 +216,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   }
 
   // CENTRO DE ALERTAS AMBIENTALES
+
   void _abrirAlertas() {
     Navigator.push(
       context,
@@ -231,6 +243,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   }
 
   // PANTALLA PRINCIPAL
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -249,7 +262,10 @@ class _DashboardScreenState extends State<DashboardScreen> {
             SizedBox(width: 10),
             Text(
               'AulaSense',
-              style: TextStyle(fontWeight: FontWeight.bold, color: moradoClaro),
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+                color: moradoClaro,
+              ),
             ),
           ],
         ),
@@ -265,18 +281,22 @@ class _DashboardScreenState extends State<DashboardScreen> {
             onPressed: _abrirAlertas,
           ),
 
+          // BOTÓN ACTUALIZAR MANUALMENTE
           IconButton(
             icon: const Icon(Icons.refresh),
             tooltip: 'Actualizar mediciones',
             onPressed: _actualizarMediciones,
           ),
 
+          // PERFIL
           IconButton(
             icon: const Icon(Icons.person_outline),
             tooltip: 'Perfil',
             onPressed: () => Navigator.push(
               context,
-              MaterialPageRoute<void>(builder: (_) => const ProfileScreen()),
+              MaterialPageRoute<void>(
+                builder: (_) => const ProfileScreen(),
+              ),
             ),
           ),
         ],
@@ -302,7 +322,10 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 children: [
                   const Text(
                     'Monitoreo ambiental',
-                    style: TextStyle(color: Colors.white70, fontSize: 16),
+                    style: TextStyle(
+                      color: Colors.white70,
+                      fontSize: 16,
+                    ),
                   ),
 
                   const SizedBox(height: 25),
@@ -320,7 +343,10 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
                   const Text(
                     'Condiciones ambientales del salón de clases',
-                    style: TextStyle(color: Colors.white60, fontSize: 14),
+                    style: TextStyle(
+                      color: Colors.white60,
+                      fontSize: 14,
+                    ),
                   ),
 
                   const SizedBox(height: 25),
@@ -333,7 +359,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     const Center(
                       child: Padding(
                         padding: EdgeInsets.all(20),
-                        child: CircularProgressIndicator(color: moradoClaro),
+                        child: CircularProgressIndicator(
+                          color: moradoClaro,
+                        ),
                       ),
                     ),
 
@@ -346,8 +374,8 @@ class _DashboardScreenState extends State<DashboardScreen> {
                       final int columnas = ancho >= 850
                           ? 3
                           : ancho >= 550
-                          ? 2
-                          : 1;
+                              ? 2
+                              : 1;
 
                       final double anchoTarjeta =
                           (ancho - (columnas - 1) * 16) / columnas;
@@ -365,8 +393,8 @@ class _DashboardScreenState extends State<DashboardScreen> {
                               color: codigo == 'C'
                                   ? Colors.greenAccent
                                   : codigo == 'S1'
-                                  ? Colors.purpleAccent
-                                  : Colors.orangeAccent,
+                                      ? Colors.purpleAccent
+                                      : Colors.orangeAccent,
                               icono: codigo == 'C'
                                   ? Icons.home_outlined
                                   : Icons.sensors,
@@ -387,12 +415,18 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     decoration: BoxDecoration(
                       color: tarjeta,
                       borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: morado.withAlpha(102)),
+                      border: Border.all(
+                        color: morado.withAlpha(102),
+                      ),
                     ),
 
                     child: const Row(
                       children: [
-                        Icon(Icons.info_outline, color: moradoClaro, size: 26),
+                        Icon(
+                          Icons.info_outline,
+                          color: moradoClaro,
+                          size: 26,
+                        ),
 
                         SizedBox(width: 12),
 
@@ -424,7 +458,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     child: ElevatedButton.icon(
                       onPressed: _abrirZonas,
 
-                      icon: const Icon(Icons.location_on_outlined),
+                      icon: const Icon(
+                        Icons.location_on_outlined,
+                      ),
 
                       label: const Text(
                         'Ver todas las zonas',
@@ -489,7 +525,10 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
       // BARRA DE NAVEGACIÓN INFERIOR
       // =====================================
-      bottomNavigationBar: AulaNavigation(currentIndex: 0, onTap: _navegar),
+      bottomNavigationBar: AulaNavigation(
+        currentIndex: 0,
+        onTap: _navegar,
+      ),
     );
   }
 
@@ -498,9 +537,12 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
   List<String> _ordenZonas() {
     final primera = ProfileSettings.instance.firstZone;
+
     return [
       ?primera,
-      ...['C', 'S1', 'S2'].where((codigo) => codigo != primera),
+      ...['C', 'S1', 'S2'].where(
+        (codigo) => codigo != primera,
+      ),
     ];
   }
 
@@ -513,12 +555,17 @@ class _DashboardScreenState extends State<DashboardScreen> {
         decoration: BoxDecoration(
           color: Colors.redAccent.withAlpha(25),
           borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: Colors.redAccent.withAlpha(100)),
+          border: Border.all(
+            color: Colors.redAccent.withAlpha(100),
+          ),
         ),
 
         child: const Row(
           children: [
-            Icon(Icons.error_outline, color: Colors.redAccent),
+            Icon(
+              Icons.error_outline,
+              color: Colors.redAccent,
+            ),
 
             SizedBox(width: 10),
 
@@ -526,7 +573,10 @@ class _DashboardScreenState extends State<DashboardScreen> {
               child: Text(
                 'No se pudo conectar con el backend. '
                 'Se conservarán las últimas mediciones disponibles.',
-                style: TextStyle(color: Colors.white, fontSize: 13),
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 13,
+                ),
               ),
             ),
           ],
@@ -549,8 +599,11 @@ class _DashboardScreenState extends State<DashboardScreen> {
             _cargando
                 ? 'Consultando mediciones...'
                 : 'Consulta mediante API REST · '
-                      'Actualización cada 30 segundos',
-            style: const TextStyle(color: Colors.greenAccent, fontSize: 13),
+                    'Actualización cada 10 segundos',
+            style: const TextStyle(
+              color: Colors.greenAccent,
+              fontSize: 13,
+            ),
           ),
         ),
       ],
@@ -558,6 +611,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   }
 
   // TARJETAS DE LAS ZONAS
+
   Widget _tarjetaZona({
     required double ancho,
     required String zona,
@@ -579,7 +633,10 @@ class _DashboardScreenState extends State<DashboardScreen> {
         color: tarjeta,
         borderRadius: BorderRadius.circular(16),
 
-        border: Border.all(color: color.withAlpha(153), width: 1.5),
+        border: Border.all(
+          color: color.withAlpha(153),
+          width: 1.5,
+        ),
       ),
 
       child: Column(
@@ -588,7 +645,11 @@ class _DashboardScreenState extends State<DashboardScreen> {
         children: [
           Row(
             children: [
-              Icon(icono, color: color, size: 26),
+              Icon(
+                icono,
+                color: color,
+                size: 26,
+              ),
 
               const SizedBox(width: 8),
 
@@ -620,7 +681,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
               const SizedBox(width: 6),
 
               Text(
-                lectura != null ? 'Medición disponible' : 'Esperando medición',
+                lectura != null
+                    ? 'Medición disponible'
+                    : 'Esperando medición',
                 style: TextStyle(
                   color: lectura != null
                       ? Colors.greenAccent
@@ -668,7 +731,12 @@ class _DashboardScreenState extends State<DashboardScreen> {
   // DISEÑO DE CADA MEDICIÓN
   // =====================================
 
-  Widget _medicion(IconData icono, String titulo, String valor, Color color) {
+  Widget _medicion(
+    IconData icono,
+    String titulo,
+    String valor,
+    Color color,
+  ) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
 
@@ -677,7 +745,11 @@ class _DashboardScreenState extends State<DashboardScreen> {
           mainAxisSize: MainAxisSize.min,
 
           children: [
-            Icon(icono, color: color, size: 20),
+            Icon(
+              icono,
+              color: color,
+              size: 20,
+            ),
 
             const SizedBox(width: 5),
 
@@ -696,7 +768,10 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
         Text(
           titulo,
-          style: const TextStyle(color: Colors.white60, fontSize: 12),
+          style: const TextStyle(
+            color: Colors.white60,
+            fontSize: 12,
+          ),
         ),
       ],
     );

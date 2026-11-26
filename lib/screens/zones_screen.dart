@@ -38,9 +38,9 @@ class _ZonesScreenState extends State<ZonesScreen> {
     // Primera consulta al abrir la pantalla.
     _actualizarMediciones();
 
-    // Consultar nuevamente cada 30 segundos.
+    // Consultar nuevamente cada 10 segundos.
     _temporizador = Timer.periodic(
-      const Duration(seconds: 30),
+      const Duration(seconds: 10),
       (_) => _actualizarMediciones(),
     );
   }

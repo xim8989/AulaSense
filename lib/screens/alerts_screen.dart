@@ -1,4 +1,3 @@
-
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -25,6 +24,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
 
   bool cargando = true;
   String? error;
+  DateTime? ultimaActualizacion;
 
   @override
   void initState() {
@@ -79,6 +79,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
 
         cargando = false;
         error = null;
+        ultimaActualizacion = DateTime.now();
       });
     } catch (e) {
       if (!mounted) return;
@@ -122,6 +123,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
         .toList();
   }
 
+  // CONTAR ZONAS CON ALERTAS
   int contarZonasConAlertas() {
     int total = 0;
 
@@ -134,6 +136,23 @@ class _AlertsScreenState extends State<AlertsScreen> {
     return total;
   }
 
+  // CONTAR ALERTAS TOTALES
+  int contarAlertasTotales() {
+    int total = 0;
+
+    for (final zona in zonas) {
+      total += obtenerAlertas(zona).length;
+    }
+
+    return total;
+  }
+
+  // CONTAR ZONAS NORMALES
+  int contarZonasNormales() {
+    return zonas.length - contarZonasConAlertas();
+  }
+
+  // NOMBRE DE ZONA
   String nombreZona(String zona) {
     switch (zona) {
       case 'C':
@@ -147,6 +166,61 @@ class _AlertsScreenState extends State<AlertsScreen> {
     }
   }
 
+  // COLOR SEGÚN ESTADO
+  Color colorEstado(String zona) {
+    return obtenerAlertas(zona).isNotEmpty
+        ? Colors.orangeAccent
+        : Colors.greenAccent;
+  }
+
+  // PUNTUACIÓN DE ZONA
+  int obtenerPuntuacion(String zona) {
+    final datos = resultados[zona] ?? {};
+    final valor = datos['puntuacion'];
+
+    if (valor is int) return valor;
+    if (valor is double) return valor.toInt();
+
+    return obtenerAlertas(zona).isEmpty ? 100 : 75;
+  }
+
+  // RECOMENDACIONES ORIENTATIVAS
+  String recomendacionAlerta(String alerta) {
+    final texto = alerta.toLowerCase();
+
+    if (texto.contains('temperatura')) {
+      return 'Revisa la ventilación y las condiciones térmicas del salón.';
+    }
+
+    if (texto.contains('humedad')) {
+      return 'Verifica la ventilación y las condiciones de humedad.';
+    }
+
+    if (texto.contains('iluminación') ||
+        texto.contains('iluminacion') ||
+        texto.contains('luz')) {
+      return 'Revisa las luminarias y la iluminación disponible.';
+    }
+
+    if (texto.contains('aire') ||
+        texto.contains('co2') ||
+        texto.contains('carbono')) {
+      return 'Considera mejorar la ventilación del espacio.';
+    }
+
+    return 'Revisa las condiciones de la zona y toma las medidas necesarias.';
+  }
+
+  // FORMATO DE FECHA
+  String formatoFecha(DateTime fecha) {
+    final hora = fecha.hour.toString().padLeft(2, '0');
+    final minuto = fecha.minute.toString().padLeft(2, '0');
+    final segundo = fecha.second.toString().padLeft(2, '0');
+
+    return '${fecha.day}/${fecha.month}/${fecha.year} '
+        '$hora:$minuto:$segundo';
+  }
+
   // PANTALLA PRINCIPAL
   @override
   Widget build(BuildContext context) {
@@ -157,6 +231,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
         backgroundColor: fondo,
         foregroundColor: Colors.white,
         elevation: 0,
+
         title: const Text(
           'Centro de alertas',
           style: TextStyle(
@@ -164,6 +239,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
             fontWeight: FontWeight.bold,
           ),
         ),
+
         actions: [
           IconButton(
             tooltip: 'Actualizar alertas',
@@ -183,16 +259,17 @@ class _AlertsScreenState extends State<AlertsScreen> {
 
           child: Center(
             child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 1000),
+              constraints: const BoxConstraints(maxWidth: 1100),
 
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
+
                 children: [
                   const Text(
                     'Alertas ambientales',
                     style: TextStyle(
                       color: Colors.white,
-                      fontSize: 26,
+                      fontSize: 28,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
@@ -200,13 +277,39 @@ class _AlertsScreenState extends State<AlertsScreen> {
                   const SizedBox(height: 8),
 
                   const Text(
-                    'Consulta las condiciones ambientales '
-                    'que requieren atención en las tres zonas.',
+                    'Supervisa las condiciones ambientales '
+                    'y detecta zonas que requieren atención.',
                     style: TextStyle(
                       color: Colors.white70,
-                      fontSize: 14,
+                      fontSize: 15,
                     ),
                   ),
+
+                  const SizedBox(height: 15),
+
+                  if (ultimaActualizacion != null && !cargando)
+                    Row(
+                      children: [
+                        const Icon(
+                          Icons.cloud_done_outlined,
+                          color: Colors.greenAccent,
+                          size: 18,
+                        ),
+
+                        const SizedBox(width: 8),
+
+                        Expanded(
+                          child: Text(
+                            'Última actualización: '
+                            '${formatoFecha(ultimaActualizacion!)}',
+                            style: const TextStyle(
+                              color: Colors.greenAccent,
+                              fontSize: 12,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
 
                   const SizedBox(height: 25),
 
@@ -226,11 +329,15 @@ class _AlertsScreenState extends State<AlertsScreen> {
 
                     const SizedBox(height: 25),
 
+                    _estadisticas(),
+
+                    const SizedBox(height: 30),
+
                     const Text(
                       'Estado por zona',
                       style: TextStyle(
                         color: Colors.white,
-                        fontSize: 20,
+                        fontSize: 22,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -239,7 +346,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
 
                     for (final zona in zonas) ...[
                       _tarjetaZona(zona),
-                      const SizedBox(height: 15),
+                      const SizedBox(height: 18),
                     ],
 
                     const SizedBox(height: 10),
@@ -258,6 +365,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
   // RESUMEN GENERAL
   Widget _resumenAlertas() {
     final total = contarZonasConAlertas();
+    final alertasTotales = contarAlertasTotales();
     final hayAlertas = total > 0;
 
     final Color colorEstado = hayAlertas
@@ -266,54 +374,176 @@ class _AlertsScreenState extends State<AlertsScreen> {
 
     return Container(
       width: double.infinity,
-      padding: const EdgeInsets.all(20),
+      padding: const EdgeInsets.all(22),
 
       decoration: BoxDecoration(
         color: tarjeta,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
+
         border: Border.all(
-          color: colorEstado.withAlpha(120),
+          color: colorEstado.withAlpha(150),
         ),
       ),
 
       child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+
         children: [
           Icon(
             hayAlertas
                 ? Icons.warning_amber_rounded
                 : Icons.check_circle_outline,
             color: colorEstado,
-            size: 36,
+            size: 42,
+          ),
+
+          const SizedBox(width: 16),
+
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+
+              children: [
+                Text(
+                  hayAlertas
+                      ? '$total de 3 zonas requieren atención'
+                      : 'Todas las zonas están en estado normal',
+
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 19,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+
+                const SizedBox(height: 8),
+
+                Text(
+                  hayAlertas
+                      ? 'Se encontraron $alertasTotales alertas '
+                          'ambientales. Consulta el detalle de cada zona.'
+                      : 'No se registran alertas ambientales '
+                          'en las zonas monitoreadas.',
+
+                  style: const TextStyle(
+                    color: Colors.white70,
+                    fontSize: 14,
+                    height: 1.5,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ESTADÍSTICAS GENERALES
+  Widget _estadisticas() {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final ancho = constraints.maxWidth;
+
+        final columnas = ancho < 500 ? 1 : 3;
+
+        return GridView.count(
+          crossAxisCount: columnas,
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+
+          crossAxisSpacing: 15,
+          mainAxisSpacing: 15,
+
+          childAspectRatio: columnas == 1 ? 3.3 : 1.5,
+
+          children: [
+            _tarjetaEstadistica(
+              titulo: 'Alertas',
+              valor: contarAlertasTotales().toString(),
+              icono: Icons.warning_amber_rounded,
+              color: Colors.orangeAccent,
+            ),
+
+            _tarjetaEstadistica(
+              titulo: 'Zonas normales',
+              valor: contarZonasNormales().toString(),
+              icono: Icons.check_circle_outline,
+              color: Colors.greenAccent,
+            ),
+
+            _tarjetaEstadistica(
+              titulo: 'Zonas monitoreadas',
+              valor: zonas.length.toString(),
+              icono: Icons.location_on_outlined,
+              color: moradoClaro,
+            ),
+          ],
+        );
+      },
+    );
+  }
+
+  // TARJETA DE ESTADÍSTICA
+  Widget _tarjetaEstadistica({
+    required String titulo,
+    required String valor,
+    required IconData icono,
+    required Color color,
+  }) {
+    return Container(
+      padding: const EdgeInsets.all(18),
+
+      decoration: BoxDecoration(
+        color: tarjeta,
+        borderRadius: BorderRadius.circular(16),
+
+        border: Border.all(
+          color: color.withAlpha(90),
+        ),
+      ),
+
+      child: Row(
+        children: [
+          Container(
+            padding: const EdgeInsets.all(12),
+
+            decoration: BoxDecoration(
+              color: color.withAlpha(25),
+              borderRadius: BorderRadius.circular(12),
+            ),
+
+            child: Icon(
+              icono,
+              color: color,
+              size: 28,
+            ),
           ),
 
           const SizedBox(width: 15),
 
           Expanded(
             child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.start,
+
               children: [
                 Text(
-                  hayAlertas
-                      ? '$total de 3 zonas con alertas'
-                      : 'Sin alertas ambientales',
-                  style: const TextStyle(
-                    color: Colors.white,
-                    fontSize: 18,
-                    fontWeight: FontWeight.bold,
-                  ),
-                ),
-
-                const SizedBox(height: 6),
-
-                Text(
-                  hayAlertas
-                      ? 'Revisa las recomendaciones '
-                        'de las zonas que requieren atención.'
-                      : 'Las tres zonas se encuentran '
-                        'sin alertas registradas.',
+                  titulo,
                   style: const TextStyle(
                     color: Colors.white70,
                     fontSize: 13,
+                  ),
+                ),
+
+                const SizedBox(height: 5),
+
+                Text(
+                  valor,
+                  style: TextStyle(
+                    color: color,
+                    fontSize: 26,
+                    fontWeight: FontWeight.bold,
                   ),
                 ),
               ],
@@ -336,22 +566,24 @@ class _AlertsScreenState extends State<AlertsScreen> {
         : Colors.greenAccent;
 
     final estado = datos['estado']?.toString() ?? '';
-    final puntuacion = datos['puntuacion'];
+    final puntuacion = obtenerPuntuacion(zona);
 
     return Container(
       width: double.infinity,
-      padding: const EdgeInsets.all(20),
+      padding: const EdgeInsets.all(22),
 
       decoration: BoxDecoration(
         color: tarjeta,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
+
         border: Border.all(
-          color: colorEstado.withAlpha(130),
+          color: colorEstado.withAlpha(140),
         ),
       ),
 
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
+
         children: [
           Row(
             children: [
@@ -360,17 +592,18 @@ class _AlertsScreenState extends State<AlertsScreen> {
                     ? Icons.notifications_active_outlined
                     : Icons.check_circle_outline,
                 color: colorEstado,
-                size: 28,
+                size: 30,
               ),
 
-              const SizedBox(width: 10),
+              const SizedBox(width: 12),
 
               Expanded(
                 child: Text(
                   nombreZona(zona),
+
                   style: const TextStyle(
                     color: Colors.white,
-                    fontSize: 18,
+                    fontSize: 19,
                     fontWeight: FontWeight.bold,
                   ),
                 ),
@@ -378,17 +611,18 @@ class _AlertsScreenState extends State<AlertsScreen> {
 
               Container(
                 padding: const EdgeInsets.symmetric(
-                  horizontal: 10,
-                  vertical: 6,
+                  horizontal: 12,
+                  vertical: 7,
                 ),
 
                 decoration: BoxDecoration(
                   color: colorEstado.withAlpha(30),
-                  borderRadius: BorderRadius.circular(20),
+                  borderRadius: BorderRadius.circular(30),
                 ),
 
                 child: Text(
                   hayAlertas ? 'Con alertas' : 'Normal',
+
                   style: TextStyle(
                     color: colorEstado,
                     fontSize: 12,
@@ -399,89 +633,195 @@ class _AlertsScreenState extends State<AlertsScreen> {
             ],
           ),
 
-          if (estado.isNotEmpty || puntuacion != null) ...[
-            const SizedBox(height: 15),
+          const SizedBox(height: 20),
 
-            Wrap(
-              spacing: 15,
-              runSpacing: 8,
-              children: [
-                if (estado.isNotEmpty)
-                  Text(
-                    'Estado: $estado',
-                    style: const TextStyle(
-                      color: Colors.white70,
-                      fontSize: 13,
-                    ),
-                  ),
+          // PUNTUACIÓN
+          Row(
+            children: [
+              const Text(
+                'Evaluación ambiental',
+                style: TextStyle(
+                  color: Colors.white70,
+                  fontSize: 14,
+                ),
+              ),
 
-                if (puntuacion != null)
-                  Text(
-                    'Puntuación: $puntuacion/100',
-                    style: const TextStyle(
-                      color: moradoClaro,
-                      fontSize: 13,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-              ],
+              const Spacer(),
+
+              Text(
+                '$puntuacion/100',
+
+                style: TextStyle(
+                  color: colorEstado,
+                  fontSize: 16,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 10),
+
+          ClipRRect(
+            borderRadius: BorderRadius.circular(20),
+
+            child: LinearProgressIndicator(
+              value: (puntuacion.clamp(0, 100)) / 100,
+              minHeight: 10,
+
+              backgroundColor: Colors.white12,
+              valueColor: AlwaysStoppedAnimation<Color>(colorEstado),
+            ),
+          ),
+
+          if (estado.isNotEmpty) ...[
+            const SizedBox(height: 12),
+
+            Text(
+              'Estado: $estado',
+              style: const TextStyle(
+                color: Colors.white70,
+                fontSize: 13,
+              ),
             ),
           ],
 
-          const SizedBox(height: 18),
+          const SizedBox(height: 20),
 
+          // ESTADO NORMAL
           if (!hayAlertas)
-            const Row(
-              children: [
-                Icon(
-                  Icons.check_circle_outline,
-                  color: Colors.greenAccent,
-                  size: 20,
-                ),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(15),
 
-                SizedBox(width: 10),
+              decoration: BoxDecoration(
+                color: Colors.greenAccent.withAlpha(15),
+                borderRadius: BorderRadius.circular(12),
+              ),
 
-                Expanded(
-                  child: Text(
-                    'No se detectaron alertas ambientales.',
-                    style: TextStyle(
-                      color: Colors.white70,
-                      fontSize: 14,
-                    ),
+              child: const Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+
+                children: [
+                  Icon(
+                    Icons.check_circle_outline,
+                    color: Colors.greenAccent,
                   ),
-                ),
-              ],
-            )
-          else
-            ...alertas.map(
-              (alerta) => Padding(
-                padding: const EdgeInsets.only(bottom: 12),
 
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Icon(
-                      Icons.warning_amber_rounded,
-                      color: Colors.orangeAccent,
-                      size: 20,
-                    ),
+                  SizedBox(width: 10),
 
-                    const SizedBox(width: 10),
-
-                    Expanded(
-                      child: Text(
-                        alerta,
-                        style: const TextStyle(
-                          color: Colors.white70,
-                          fontSize: 14,
-                          height: 1.4,
-                        ),
+                  Expanded(
+                    child: Text(
+                      'No se detectaron alertas ambientales. '
+                      'La zona se encuentra dentro de las '
+                      'condiciones evaluadas.',
+                      style: TextStyle(
+                        color: Colors.white70,
+                        fontSize: 14,
+                        height: 1.5,
                       ),
                     ),
-                  ],
-                ),
+                  ),
+                ],
+              ),
+            )
+
+          // ALERTAS
+          else ...[
+            Text(
+              'Alertas detectadas (${alertas.length})',
+
+              style: const TextStyle(
+                color: Colors.orangeAccent,
+                fontSize: 16,
+                fontWeight: FontWeight.bold,
               ),
             ),
+
+            const SizedBox(height: 15),
+
+            for (final alerta in alertas)
+              _detalleAlerta(alerta),
+          ],
+        ],
+      ),
+    );
+  }
+
+  // DETALLE DE ALERTA
+  Widget _detalleAlerta(String alerta) {
+    return Container(
+      width: double.infinity,
+      margin: const EdgeInsets.only(bottom: 12),
+      padding: const EdgeInsets.all(15),
+
+      decoration: BoxDecoration(
+        color: Colors.orangeAccent.withAlpha(15),
+        borderRadius: BorderRadius.circular(14),
+
+        border: Border.all(
+          color: Colors.orangeAccent.withAlpha(60),
+        ),
+      ),
+
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+
+        children: [
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+
+            children: [
+              const Icon(
+                Icons.warning_amber_rounded,
+                color: Colors.orangeAccent,
+                size: 22,
+              ),
+
+              const SizedBox(width: 10),
+
+              Expanded(
+                child: Text(
+                  alerta,
+
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 14,
+                    height: 1.5,
+                    fontWeight: FontWeight.w500,
+                  ),
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 12),
+
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+
+            children: [
+              const Icon(
+                Icons.lightbulb_outline,
+                color: moradoClaro,
+                size: 20,
+              ),
+
+              const SizedBox(width: 10),
+
+              Expanded(
+                child: Text(
+                  recomendacionAlerta(alerta),
+
+                  style: const TextStyle(
+                    color: Colors.white70,
+                    fontSize: 13,
+                    height: 1.5,
+                  ),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     );
@@ -491,11 +831,12 @@ class _AlertsScreenState extends State<AlertsScreen> {
   Widget _tarjetaError() {
     return Container(
       width: double.infinity,
-      padding: const EdgeInsets.all(20),
+      padding: const EdgeInsets.all(25),
 
       decoration: BoxDecoration(
         color: tarjeta,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
+
         border: Border.all(
           color: Colors.redAccent.withAlpha(120),
         ),
@@ -504,31 +845,52 @@ class _AlertsScreenState extends State<AlertsScreen> {
       child: Column(
         children: [
           const Icon(
-            Icons.error_outline,
+            Icons.cloud_off_outlined,
             color: Colors.redAccent,
-            size: 42,
+            size: 50,
           ),
 
-          const SizedBox(height: 15),
+          const SizedBox(height: 18),
 
           Text(
             error ?? 'Ocurrió un error.',
             textAlign: TextAlign.center,
+
             style: const TextStyle(
               color: Colors.white,
-              fontSize: 15,
+              fontSize: 16,
             ),
           ),
 
-          const SizedBox(height: 20),
+          const SizedBox(height: 12),
+
+          const Text(
+            'Verifica que el servidor backend esté '
+            'funcionando correctamente.',
+            textAlign: TextAlign.center,
+
+            style: TextStyle(
+              color: Colors.white70,
+              fontSize: 14,
+              height: 1.5,
+            ),
+          ),
+
+          const SizedBox(height: 22),
 
           ElevatedButton.icon(
             onPressed: cargarAlertas,
             icon: const Icon(Icons.refresh),
             label: const Text('Reintentar'),
+
             style: ElevatedButton.styleFrom(
               backgroundColor: morado,
               foregroundColor: Colors.white,
+
+              padding: const EdgeInsets.symmetric(
+                horizontal: 25,
+                vertical: 14,
+              ),
             ),
           ),
         ],
@@ -540,22 +902,25 @@ class _AlertsScreenState extends State<AlertsScreen> {
   Widget _avisoInformativo() {
     return Container(
       width: double.infinity,
-      padding: const EdgeInsets.all(18),
+      padding: const EdgeInsets.all(20),
 
       decoration: BoxDecoration(
         color: tarjeta,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(16),
+
         border: Border.all(
-          color: morado.withAlpha(90),
+          color: morado.withAlpha(100),
         ),
       ),
 
       child: const Row(
         crossAxisAlignment: CrossAxisAlignment.start,
+
         children: [
           Icon(
             Icons.info_outline,
             color: moradoClaro,
+            size: 24,
           ),
 
           SizedBox(width: 12),
@@ -563,15 +928,17 @@ class _AlertsScreenState extends State<AlertsScreen> {
           Expanded(
             child: Text(
               'Las alertas se generan mediante el análisis '
-              'de temperatura, humedad e iluminación. '
-              'Actualmente se utilizan mediciones de prueba '
-              'del backend Node.js. Cuando se conecte '
-              'el Particle Photon, se podrán analizar '
-              'las mediciones reales.',
+              'de las mediciones ambientales de cada zona. '
+              'Las recomendaciones mostradas son orientativas. '
+              'Actualmente el sistema utiliza los datos '
+              'proporcionados por el backend Node.js. '
+              'La precisión del monitoreo depende de la '
+              'disponibilidad y actualización de los sensores.',
+
               style: TextStyle(
                 color: Colors.white70,
                 fontSize: 13,
-                height: 1.4,
+                height: 1.6,
               ),
             ),
           ),

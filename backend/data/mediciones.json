@@ -13,6 +13,5788 @@
       "humedad": 56,
       "iluminacion": 400,
       "fecha": "2026-10-29T04:24:35.655Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.5,
+      "humedad": 48,
+      "iluminacion": 210,
+      "fecha": "2026-10-29T05:00:00.000Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 49,
+      "iluminacion": 230,
+      "fecha": "2026-10-29T05:10:00.000Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 25,
+      "humedad": 55,
+      "iluminacion": 430,
+      "fecha": "2026-10-29T05:05:00.000Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 25.3,
+      "humedad": 54,
+      "iluminacion": 450,
+      "fecha": "2026-10-29T05:15:00.000Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.8,
+      "humedad": 54.7,
+      "iluminacion": 391,
+      "fecha": "2026-11-26T12:29:19.866Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 50.9,
+      "iluminacion": 218,
+      "fecha": "2026-11-26T12:29:19.908Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 25.6,
+      "humedad": 54.9,
+      "iluminacion": 441,
+      "fecha": "2026-11-26T12:29:19.914Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.5,
+      "humedad": 55.1,
+      "iluminacion": 401,
+      "fecha": "2026-11-26T12:29:29.875Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.1,
+      "humedad": 51.8,
+      "iluminacion": 198,
+      "fecha": "2026-11-26T12:29:29.880Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26,
+      "humedad": 55.4,
+      "iluminacion": 418,
+      "fecha": "2026-11-26T12:29:29.882Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.4,
+      "humedad": 53.3,
+      "iluminacion": 419,
+      "fecha": "2026-11-26T12:29:39.887Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 53.2,
+      "iluminacion": 184,
+      "fecha": "2026-11-26T12:29:39.894Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.4,
+      "humedad": 56.1,
+      "iluminacion": 417,
+      "fecha": "2026-11-26T12:29:39.898Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.3,
+      "humedad": 54.9,
+      "iluminacion": 411,
+      "fecha": "2026-11-26T12:29:49.888Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.4,
+      "humedad": 52,
+      "iluminacion": 167,
+      "fecha": "2026-11-26T12:29:49.897Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.2,
+      "humedad": 54.7,
+      "iluminacion": 406,
+      "fecha": "2026-11-26T12:29:49.900Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.6,
+      "humedad": 54.3,
+      "iluminacion": 398,
+      "fecha": "2026-11-26T12:29:59.888Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.4,
+      "humedad": 52,
+      "iluminacion": 147,
+      "fecha": "2026-11-26T12:29:59.893Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.3,
+      "humedad": 55.2,
+      "iluminacion": 385,
+      "fecha": "2026-11-26T12:29:59.897Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.4,
+      "humedad": 53.3,
+      "iluminacion": 415,
+      "fecha": "2026-11-26T12:30:09.888Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.1,
+      "humedad": 50.6,
+      "iluminacion": 171,
+      "fecha": "2026-11-26T12:30:09.893Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.1,
+      "humedad": 54.4,
+      "iluminacion": 387,
+      "fecha": "2026-11-26T12:30:09.897Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.3,
+      "humedad": 51.4,
+      "iluminacion": 413,
+      "fecha": "2026-11-26T12:30:19.892Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 52.4,
+      "iluminacion": 156,
+      "fecha": "2026-11-26T12:30:19.896Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.2,
+      "humedad": 54.5,
+      "iluminacion": 396,
+      "fecha": "2026-11-26T12:30:19.901Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26,
+      "humedad": 49.5,
+      "iluminacion": 396,
+      "fecha": "2026-11-26T12:30:29.907Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.5,
+      "humedad": 51.5,
+      "iluminacion": 169,
+      "fecha": "2026-11-26T12:30:29.910Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.1,
+      "humedad": 54.3,
+      "iluminacion": 375,
+      "fecha": "2026-11-26T12:30:29.915Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.1,
+      "humedad": 47.6,
+      "iluminacion": 395,
+      "fecha": "2026-11-26T12:30:39.911Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 52.2,
+      "iluminacion": 157,
+      "fecha": "2026-11-26T12:30:39.917Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.3,
+      "humedad": 55.1,
+      "iluminacion": 388,
+      "fecha": "2026-11-26T12:30:39.921Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.4,
+      "humedad": 47.9,
+      "iluminacion": 386,
+      "fecha": "2026-11-26T12:30:49.913Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 53,
+      "iluminacion": 162,
+      "fecha": "2026-11-26T12:30:49.919Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.5,
+      "humedad": 57,
+      "iluminacion": 399,
+      "fecha": "2026-11-26T12:30:49.922Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26.4,
+      "humedad": 47.6,
+      "iluminacion": 369,
+      "fecha": "2026-11-26T12:30:59.928Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.1,
+      "humedad": 51,
+      "iluminacion": 138,
+      "fecha": "2026-11-26T12:30:59.931Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.8,
+      "humedad": 58.5,
+      "iluminacion": 377,
+      "fecha": "2026-11-26T12:30:59.933Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 26,
+      "humedad": 47.8,
+      "iluminacion": 387,
+      "fecha": "2026-11-26T12:31:09.930Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 50.7,
+      "iluminacion": 146,
+      "fecha": "2026-11-26T12:31:09.936Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.9,
+      "humedad": 58.7,
+      "iluminacion": 395,
+      "fecha": "2026-11-26T12:31:09.940Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.7,
+      "humedad": 49.5,
+      "iluminacion": 372,
+      "fecha": "2026-11-26T12:31:19.935Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 52,
+      "iluminacion": 129,
+      "fecha": "2026-11-26T12:31:19.945Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27,
+      "humedad": 58.5,
+      "iluminacion": 377,
+      "fecha": "2026-11-26T12:31:19.951Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.7,
+      "humedad": 48.1,
+      "iluminacion": 380,
+      "fecha": "2026-11-26T12:31:29.949Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.3,
+      "humedad": 51.3,
+      "iluminacion": 108,
+      "fecha": "2026-11-26T12:31:29.953Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.9,
+      "humedad": 59.9,
+      "iluminacion": 379,
+      "fecha": "2026-11-26T12:31:29.958Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.7,
+      "humedad": 49.9,
+      "iluminacion": 405,
+      "fecha": "2026-11-26T12:31:39.950Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 49.3,
+      "iluminacion": 126,
+      "fecha": "2026-11-26T12:31:39.954Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.7,
+      "humedad": 58.6,
+      "iluminacion": 360,
+      "fecha": "2026-11-26T12:31:39.957Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.8,
+      "humedad": 49.2,
+      "iluminacion": 382,
+      "fecha": "2026-11-26T12:31:49.956Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 50.9,
+      "iluminacion": 107,
+      "fecha": "2026-11-26T12:31:49.960Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.8,
+      "humedad": 58.3,
+      "iluminacion": 336,
+      "fecha": "2026-11-26T12:31:49.963Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.5,
+      "humedad": 49.1,
+      "iluminacion": 361,
+      "fecha": "2026-11-26T12:31:59.959Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 52.6,
+      "iluminacion": 111,
+      "fecha": "2026-11-26T12:31:59.990Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.2,
+      "humedad": 58.4,
+      "iluminacion": 318,
+      "fecha": "2026-11-26T12:31:59.995Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.2,
+      "humedad": 48.6,
+      "iluminacion": 340,
+      "fecha": "2026-11-26T12:32:09.971Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 51.5,
+      "iluminacion": 127,
+      "fecha": "2026-11-26T12:32:09.975Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 59.1,
+      "iluminacion": 338,
+      "fecha": "2026-11-26T12:32:09.980Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.4,
+      "humedad": 50.2,
+      "iluminacion": 334,
+      "fecha": "2026-11-26T12:32:19.981Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 52.4,
+      "iluminacion": 141,
+      "fecha": "2026-11-26T12:32:19.987Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 59.4,
+      "iluminacion": 340,
+      "fecha": "2026-11-26T12:32:19.990Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.5,
+      "humedad": 50.6,
+      "iluminacion": 314,
+      "fecha": "2026-11-26T12:32:29.981Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.6,
+      "humedad": 52.1,
+      "iluminacion": 133,
+      "fecha": "2026-11-26T12:32:29.987Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28,
+      "humedad": 60.7,
+      "iluminacion": 361,
+      "fecha": "2026-11-26T12:32:29.990Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.2,
+      "humedad": 51.4,
+      "iluminacion": 324,
+      "fecha": "2026-11-26T12:32:39.994Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 52.2,
+      "iluminacion": 158,
+      "fecha": "2026-11-26T12:32:39.998Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.9,
+      "humedad": 60.7,
+      "iluminacion": 347,
+      "fecha": "2026-11-26T12:32:40.001Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 50.9,
+      "iluminacion": 311,
+      "fecha": "2026-11-26T12:32:50.008Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.7,
+      "humedad": 50.6,
+      "iluminacion": 167,
+      "fecha": "2026-11-26T12:32:50.013Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.2,
+      "humedad": 59.3,
+      "iluminacion": 363,
+      "fecha": "2026-11-26T12:32:50.018Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.9,
+      "humedad": 48.9,
+      "iluminacion": 300,
+      "fecha": "2026-11-26T12:33:00.015Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.6,
+      "humedad": 51.9,
+      "iluminacion": 168,
+      "fecha": "2026-11-26T12:33:00.023Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 60.7,
+      "iluminacion": 368,
+      "fecha": "2026-11-26T12:33:00.030Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 47.6,
+      "iluminacion": 292,
+      "fecha": "2026-11-26T12:33:10.016Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 53.4,
+      "iluminacion": 179,
+      "fecha": "2026-11-26T12:33:10.023Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 62.3,
+      "iluminacion": 355,
+      "fecha": "2026-11-26T12:33:10.028Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 48.7,
+      "iluminacion": 282,
+      "fecha": "2026-11-26T12:33:20.029Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.3,
+      "humedad": 53,
+      "iluminacion": 155,
+      "fecha": "2026-11-26T12:33:20.040Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.3,
+      "humedad": 61,
+      "iluminacion": 347,
+      "fecha": "2026-11-26T12:33:20.046Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 48.3,
+      "iluminacion": 272,
+      "fecha": "2026-11-26T12:33:30.033Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.3,
+      "humedad": 54.4,
+      "iluminacion": 141,
+      "fecha": "2026-11-26T12:33:30.037Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 60.2,
+      "iluminacion": 363,
+      "fecha": "2026-11-26T12:33:30.041Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.3,
+      "humedad": 48,
+      "iluminacion": 266,
+      "fecha": "2026-11-26T12:33:40.038Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 53,
+      "iluminacion": 162,
+      "fecha": "2026-11-26T12:33:40.042Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 61.7,
+      "iluminacion": 363,
+      "fecha": "2026-11-26T12:33:40.045Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 46.7,
+      "iluminacion": 290,
+      "fecha": "2026-11-26T12:33:50.039Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.3,
+      "humedad": 53.2,
+      "iluminacion": 174,
+      "fecha": "2026-11-26T12:33:50.043Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 59.9,
+      "iluminacion": 361,
+      "fecha": "2026-11-26T12:33:50.048Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 46.2,
+      "iluminacion": 310,
+      "fecha": "2026-11-26T12:34:00.052Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 53,
+      "iluminacion": 186,
+      "fecha": "2026-11-26T12:34:00.058Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 60.7,
+      "iluminacion": 346,
+      "fecha": "2026-11-26T12:34:00.065Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.6,
+      "humedad": 46.5,
+      "iluminacion": 317,
+      "fecha": "2026-11-26T12:34:10.054Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.3,
+      "humedad": 54.3,
+      "iluminacion": 182,
+      "fecha": "2026-11-26T12:34:10.057Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 62.2,
+      "iluminacion": 341,
+      "fecha": "2026-11-26T12:34:10.060Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.6,
+      "humedad": 48.3,
+      "iluminacion": 307,
+      "fecha": "2026-11-26T12:34:20.059Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.4,
+      "humedad": 54,
+      "iluminacion": 193,
+      "fecha": "2026-11-26T12:34:20.067Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 61.6,
+      "iluminacion": 333,
+      "fecha": "2026-11-26T12:34:20.069Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.7,
+      "humedad": 46.6,
+      "iluminacion": 284,
+      "fecha": "2026-11-26T12:34:30.062Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.5,
+      "humedad": 53.6,
+      "iluminacion": 170,
+      "fecha": "2026-11-26T12:34:30.068Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 60.8,
+      "iluminacion": 319,
+      "fecha": "2026-11-26T12:34:30.073Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.5,
+      "humedad": 44.9,
+      "iluminacion": 284,
+      "fecha": "2026-11-26T12:34:40.065Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.7,
+      "humedad": 52.2,
+      "iluminacion": 184,
+      "fecha": "2026-11-26T12:34:40.070Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 60.2,
+      "iluminacion": 306,
+      "fecha": "2026-11-26T12:34:40.074Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.6,
+      "humedad": 45.5,
+      "iluminacion": 277,
+      "fecha": "2026-11-26T12:34:50.072Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.9,
+      "humedad": 50.4,
+      "iluminacion": 207,
+      "fecha": "2026-11-26T12:34:50.083Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 61.2,
+      "iluminacion": 320,
+      "fecha": "2026-11-26T12:34:50.090Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.5,
+      "humedad": 44.2,
+      "iluminacion": 276,
+      "fecha": "2026-11-26T12:35:00.084Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.6,
+      "humedad": 51.9,
+      "iluminacion": 184,
+      "fecha": "2026-11-26T12:35:00.087Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 60.5,
+      "iluminacion": 337,
+      "fecha": "2026-11-26T12:35:00.089Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.4,
+      "humedad": 45.3,
+      "iluminacion": 261,
+      "fecha": "2026-11-26T12:35:10.084Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.5,
+      "humedad": 51.1,
+      "iluminacion": 190,
+      "fecha": "2026-11-26T12:35:10.100Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 60.9,
+      "iluminacion": 331,
+      "fecha": "2026-11-26T12:35:10.109Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 45.3,
+      "iluminacion": 263,
+      "fecha": "2026-11-26T12:35:20.095Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.7,
+      "humedad": 51.2,
+      "iluminacion": 194,
+      "fecha": "2026-11-26T12:35:20.106Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.1,
+      "humedad": 61,
+      "iluminacion": 317,
+      "fecha": "2026-11-26T12:35:20.119Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 46.1,
+      "iluminacion": 263,
+      "fecha": "2026-11-26T12:35:30.096Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.5,
+      "humedad": 52.4,
+      "iluminacion": 180,
+      "fecha": "2026-11-26T12:35:30.103Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 59.8,
+      "iluminacion": 309,
+      "fecha": "2026-11-26T12:35:30.107Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 44.6,
+      "iluminacion": 265,
+      "fecha": "2026-11-26T12:35:40.098Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.6,
+      "humedad": 52.8,
+      "iluminacion": 155,
+      "fecha": "2026-11-26T12:35:40.105Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.1,
+      "humedad": 60.3,
+      "iluminacion": 287,
+      "fecha": "2026-11-26T12:35:40.109Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 46.4,
+      "iluminacion": 288,
+      "fecha": "2026-11-26T12:35:50.104Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.9,
+      "humedad": 52.9,
+      "iluminacion": 150,
+      "fecha": "2026-11-26T12:35:50.115Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.9,
+      "humedad": 60.2,
+      "iluminacion": 286,
+      "fecha": "2026-11-26T12:35:50.122Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.6,
+      "humedad": 45.7,
+      "iluminacion": 283,
+      "fecha": "2026-11-26T12:36:00.105Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.6,
+      "humedad": 53.8,
+      "iluminacion": 174,
+      "fecha": "2026-11-26T12:36:00.111Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27,
+      "humedad": 61.9,
+      "iluminacion": 309,
+      "fecha": "2026-11-26T12:36:00.117Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 46.7,
+      "iluminacion": 277,
+      "fecha": "2026-11-26T12:36:10.115Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.7,
+      "humedad": 52.9,
+      "iluminacion": 160,
+      "fecha": "2026-11-26T12:36:10.122Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.8,
+      "humedad": 62.8,
+      "iluminacion": 319,
+      "fecha": "2026-11-26T12:36:10.131Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 46.4,
+      "iluminacion": 274,
+      "fecha": "2026-11-26T12:36:20.117Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.8,
+      "humedad": 52.2,
+      "iluminacion": 136,
+      "fecha": "2026-11-26T12:36:20.124Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.2,
+      "humedad": 64,
+      "iluminacion": 314,
+      "fecha": "2026-11-26T12:36:20.129Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.9,
+      "humedad": 45.8,
+      "iluminacion": 254,
+      "fecha": "2026-11-26T12:36:30.120Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.9,
+      "humedad": 53.5,
+      "iluminacion": 112,
+      "fecha": "2026-11-26T12:36:30.128Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.1,
+      "humedad": 64.9,
+      "iluminacion": 316,
+      "fecha": "2026-11-26T12:36:30.135Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25,
+      "humedad": 46.6,
+      "iluminacion": 265,
+      "fecha": "2026-11-26T12:36:40.128Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.6,
+      "humedad": 51.8,
+      "iluminacion": 88,
+      "fecha": "2026-11-26T12:36:40.137Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.3,
+      "humedad": 66.5,
+      "iluminacion": 336,
+      "fecha": "2026-11-26T12:36:40.145Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.9,
+      "humedad": 47.5,
+      "iluminacion": 259,
+      "fecha": "2026-11-26T12:36:50.133Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.7,
+      "humedad": 51,
+      "iluminacion": 63,
+      "fecha": "2026-11-26T12:36:50.143Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 65.6,
+      "iluminacion": 353,
+      "fecha": "2026-11-26T12:36:50.149Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 46.3,
+      "iluminacion": 262,
+      "fecha": "2026-11-26T12:37:00.133Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25,
+      "humedad": 50.7,
+      "iluminacion": 68,
+      "fecha": "2026-11-26T12:37:00.137Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 66.3,
+      "iluminacion": 377,
+      "fecha": "2026-11-26T12:37:00.142Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25,
+      "humedad": 44.8,
+      "iluminacion": 254,
+      "fecha": "2026-11-26T12:37:10.140Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.1,
+      "humedad": 48.7,
+      "iluminacion": 80,
+      "fecha": "2026-11-26T12:37:10.149Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 65.1,
+      "iluminacion": 376,
+      "fecha": "2026-11-26T12:37:10.157Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.7,
+      "humedad": 44.2,
+      "iluminacion": 264,
+      "fecha": "2026-11-26T12:37:20.153Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.2,
+      "humedad": 47,
+      "iluminacion": 99,
+      "fecha": "2026-11-26T12:37:20.162Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 66.5,
+      "iluminacion": 388,
+      "fecha": "2026-11-26T12:37:20.167Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.7,
+      "humedad": 43.4,
+      "iluminacion": 253,
+      "fecha": "2026-11-26T12:37:30.230Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.4,
+      "humedad": 46.2,
+      "iluminacion": 101,
+      "fecha": "2026-11-26T12:37:30.234Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 65.6,
+      "iluminacion": 373,
+      "fecha": "2026-11-26T12:37:30.237Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.6,
+      "humedad": 43.3,
+      "iluminacion": 249,
+      "fecha": "2026-11-26T12:37:40.232Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.1,
+      "humedad": 46.2,
+      "iluminacion": 125,
+      "fecha": "2026-11-26T12:37:40.239Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.9,
+      "humedad": 65.2,
+      "iluminacion": 355,
+      "fecha": "2026-11-26T12:37:40.248Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25,
+      "humedad": 42.2,
+      "iluminacion": 262,
+      "fecha": "2026-11-26T12:37:50.235Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.7,
+      "humedad": 46.7,
+      "iluminacion": 102,
+      "fecha": "2026-11-26T12:37:50.244Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25,
+      "humedad": 42.7,
+      "iluminacion": 254,
+      "fecha": "2026-11-26T12:38:00.247Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.9,
+      "humedad": 48.3,
+      "iluminacion": 113,
+      "fecha": "2026-11-26T12:38:00.254Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.2,
+      "humedad": 64.8,
+      "iluminacion": 366,
+      "fecha": "2026-11-26T12:38:00.260Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.7,
+      "humedad": 44,
+      "iluminacion": 246,
+      "fecha": "2026-11-26T12:38:10.261Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.8,
+      "humedad": 47.6,
+      "iluminacion": 91,
+      "fecha": "2026-11-26T12:38:10.264Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 64.5,
+      "iluminacion": 370,
+      "fecha": "2026-11-26T12:38:10.267Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 45.5,
+      "iluminacion": 251,
+      "fecha": "2026-11-26T12:38:20.273Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.5,
+      "humedad": 46.7,
+      "iluminacion": 68,
+      "fecha": "2026-11-26T12:38:20.281Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 62.9,
+      "iluminacion": 383,
+      "fecha": "2026-11-26T12:38:20.286Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.7,
+      "humedad": 43.9,
+      "iluminacion": 236,
+      "fecha": "2026-11-26T12:38:30.280Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.8,
+      "humedad": 47.9,
+      "iluminacion": 57,
+      "fecha": "2026-11-26T12:38:30.288Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 62.6,
+      "iluminacion": 391,
+      "fecha": "2026-11-26T12:38:30.293Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.7,
+      "humedad": 42,
+      "iluminacion": 216,
+      "fecha": "2026-11-26T12:38:40.294Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.9,
+      "humedad": 48.5,
+      "iluminacion": 79,
+      "fecha": "2026-11-26T12:38:40.300Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.2,
+      "humedad": 61.6,
+      "iluminacion": 397,
+      "fecha": "2026-11-26T12:38:40.305Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.6,
+      "humedad": 42.1,
+      "iluminacion": 227,
+      "fecha": "2026-11-26T12:38:50.298Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.9,
+      "humedad": 49,
+      "iluminacion": 85,
+      "fecha": "2026-11-26T12:38:50.306Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 63,
+      "iluminacion": 411,
+      "fecha": "2026-11-26T12:38:50.310Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 41.9,
+      "iluminacion": 243,
+      "fecha": "2026-11-26T12:39:00.307Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.5,
+      "humedad": 49.4,
+      "iluminacion": 86,
+      "fecha": "2026-11-26T12:39:00.313Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 64.3,
+      "iluminacion": 391,
+      "fecha": "2026-11-26T12:39:00.318Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 40.2,
+      "iluminacion": 218,
+      "fecha": "2026-11-26T12:39:10.314Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 47.7,
+      "iluminacion": 89,
+      "fecha": "2026-11-26T12:39:10.319Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 64,
+      "iluminacion": 378,
+      "fecha": "2026-11-26T12:39:10.324Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 39.4,
+      "iluminacion": 220,
+      "fecha": "2026-11-26T12:39:20.314Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 49.4,
+      "iluminacion": 104,
+      "fecha": "2026-11-26T12:39:20.319Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.2,
+      "humedad": 65.1,
+      "iluminacion": 387,
+      "fecha": "2026-11-26T12:39:20.323Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 39.3,
+      "iluminacion": 197,
+      "fecha": "2026-11-26T12:39:30.315Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 50,
+      "iluminacion": 93,
+      "fecha": "2026-11-26T12:39:30.318Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 66.6,
+      "iluminacion": 384,
+      "fecha": "2026-11-26T12:39:30.321Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.9,
+      "humedad": 38,
+      "iluminacion": 214,
+      "fecha": "2026-11-26T12:39:40.316Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 50.9,
+      "iluminacion": 105,
+      "fecha": "2026-11-26T12:39:40.321Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 66.7,
+      "iluminacion": 377,
+      "fecha": "2026-11-26T12:39:40.325Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.2,
+      "humedad": 38.7,
+      "iluminacion": 215,
+      "fecha": "2026-11-26T12:39:50.322Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 52.1,
+      "iluminacion": 128,
+      "fecha": "2026-11-26T12:39:50.326Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.9,
+      "humedad": 65.8,
+      "iluminacion": 387,
+      "fecha": "2026-11-26T12:39:50.332Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.4,
+      "humedad": 37.2,
+      "iluminacion": 229,
+      "fecha": "2026-11-26T12:40:00.322Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 50.9,
+      "iluminacion": 103,
+      "fecha": "2026-11-26T12:40:00.328Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 64.4,
+      "iluminacion": 401,
+      "fecha": "2026-11-26T12:40:00.334Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.2,
+      "humedad": 38.9,
+      "iluminacion": 245,
+      "fecha": "2026-11-26T12:40:10.328Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.6,
+      "humedad": 51.7,
+      "iluminacion": 83,
+      "fecha": "2026-11-26T12:40:10.348Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 64.5,
+      "iluminacion": 410,
+      "fecha": "2026-11-26T12:40:10.352Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.6,
+      "humedad": 39.8,
+      "iluminacion": 233,
+      "fecha": "2026-11-26T12:40:20.338Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.5,
+      "humedad": 52.7,
+      "iluminacion": 62,
+      "fecha": "2026-11-26T12:40:20.342Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28,
+      "humedad": 64.3,
+      "iluminacion": 395,
+      "fecha": "2026-11-26T12:40:20.346Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.3,
+      "humedad": 38.1,
+      "iluminacion": 215,
+      "fecha": "2026-11-26T12:40:30.339Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 53.8,
+      "iluminacion": 50,
+      "fecha": "2026-11-26T12:40:30.362Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.1,
+      "humedad": 65.9,
+      "iluminacion": 409,
+      "fecha": "2026-11-26T12:40:30.368Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25,
+      "humedad": 37.9,
+      "iluminacion": 191,
+      "fecha": "2026-11-26T12:40:40.350Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.7,
+      "humedad": 53.3,
+      "iluminacion": 50,
+      "fecha": "2026-11-26T12:40:40.354Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.9,
+      "humedad": 64.2,
+      "iluminacion": 420,
+      "fecha": "2026-11-26T12:40:40.359Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.2,
+      "humedad": 37.3,
+      "iluminacion": 202,
+      "fecha": "2026-11-26T12:40:50.350Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25,
+      "humedad": 35.5,
+      "iluminacion": 192,
+      "fecha": "2026-11-26T12:41:00.361Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 54.1,
+      "iluminacion": 65,
+      "fecha": "2026-11-26T12:41:00.366Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 63.9,
+      "iluminacion": 396,
+      "fecha": "2026-11-26T12:41:00.371Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.4,
+      "humedad": 36.4,
+      "iluminacion": 198,
+      "fecha": "2026-11-26T12:41:10.368Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.6,
+      "humedad": 55.1,
+      "iluminacion": 77,
+      "fecha": "2026-11-26T12:41:10.379Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 63.2,
+      "iluminacion": 391,
+      "fecha": "2026-11-26T12:41:10.383Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.6,
+      "humedad": 36.7,
+      "iluminacion": 188,
+      "fecha": "2026-11-26T12:41:20.370Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 55.7,
+      "iluminacion": 69,
+      "fecha": "2026-11-26T12:41:20.375Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 63.8,
+      "iluminacion": 415,
+      "fecha": "2026-11-26T12:41:20.379Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.7,
+      "humedad": 36.2,
+      "iluminacion": 204,
+      "fecha": "2026-11-26T12:41:30.376Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 57.1,
+      "iluminacion": 82,
+      "fecha": "2026-11-26T12:41:30.385Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 63.8,
+      "iluminacion": 423,
+      "fecha": "2026-11-26T12:41:30.389Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.3,
+      "humedad": 34.4,
+      "iluminacion": 187,
+      "fecha": "2026-11-26T12:41:40.389Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.1,
+      "humedad": 55.6,
+      "iluminacion": 98,
+      "fecha": "2026-11-26T12:41:40.393Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 62.7,
+      "iluminacion": 441,
+      "fecha": "2026-11-26T12:41:40.399Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.7,
+      "humedad": 34.5,
+      "iluminacion": 173,
+      "fecha": "2026-11-26T12:41:50.389Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 57.6,
+      "iluminacion": 78,
+      "fecha": "2026-11-26T12:41:50.396Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.1,
+      "humedad": 63.7,
+      "iluminacion": 457,
+      "fecha": "2026-11-26T12:41:50.401Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.9,
+      "humedad": 35.6,
+      "iluminacion": 182,
+      "fecha": "2026-11-26T12:42:00.397Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 56.2,
+      "iluminacion": 93,
+      "fecha": "2026-11-26T12:42:00.404Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.1,
+      "humedad": 64.8,
+      "iluminacion": 457,
+      "fecha": "2026-11-26T12:42:00.409Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.9,
+      "humedad": 35.9,
+      "iluminacion": 204,
+      "fecha": "2026-11-26T12:42:10.411Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 55,
+      "iluminacion": 117,
+      "fecha": "2026-11-26T12:42:10.416Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.8,
+      "humedad": 64.7,
+      "iluminacion": 445,
+      "fecha": "2026-11-26T12:42:10.420Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.6,
+      "humedad": 36.2,
+      "iluminacion": 203,
+      "fecha": "2026-11-26T12:42:20.425Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.6,
+      "humedad": 56.4,
+      "iluminacion": 99,
+      "fecha": "2026-11-26T12:42:20.430Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.7,
+      "humedad": 66.3,
+      "iluminacion": 434,
+      "fecha": "2026-11-26T12:42:20.434Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.4,
+      "humedad": 37.1,
+      "iluminacion": 179,
+      "fecha": "2026-11-26T12:42:30.438Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.6,
+      "humedad": 55.4,
+      "iluminacion": 95,
+      "fecha": "2026-11-26T12:42:30.457Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.1,
+      "humedad": 66,
+      "iluminacion": 418,
+      "fecha": "2026-11-26T12:42:30.464Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 37.7,
+      "iluminacion": 194,
+      "fecha": "2026-11-26T12:42:40.439Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.4,
+      "humedad": 55,
+      "iluminacion": 115,
+      "fecha": "2026-11-26T12:42:40.444Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.9,
+      "humedad": 65.4,
+      "iluminacion": 413,
+      "fecha": "2026-11-26T12:42:40.448Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 35.7,
+      "iluminacion": 202,
+      "fecha": "2026-11-26T12:42:50.447Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.5,
+      "humedad": 55.6,
+      "iluminacion": 111,
+      "fecha": "2026-11-26T12:42:50.452Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.5,
+      "humedad": 64.7,
+      "iluminacion": 409,
+      "fecha": "2026-11-26T12:42:50.455Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 34,
+      "iluminacion": 184,
+      "fecha": "2026-11-26T12:43:00.450Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 53.9,
+      "iluminacion": 98,
+      "fecha": "2026-11-26T12:43:00.456Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.8,
+      "humedad": 66.7,
+      "iluminacion": 385,
+      "fecha": "2026-11-26T12:43:00.461Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 25.1,
+      "humedad": 32.1,
+      "iluminacion": 203,
+      "fecha": "2026-11-26T12:43:10.452Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 55.4,
+      "iluminacion": 119,
+      "fecha": "2026-11-26T12:43:10.458Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.9,
+      "humedad": 67.1,
+      "iluminacion": 382,
+      "fecha": "2026-11-26T12:43:10.463Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.8,
+      "humedad": 32.3,
+      "iluminacion": 209,
+      "fecha": "2026-11-26T12:43:20.462Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.7,
+      "humedad": 57.3,
+      "iluminacion": 123,
+      "fecha": "2026-11-26T12:43:20.473Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.2,
+      "humedad": 66.3,
+      "iluminacion": 381,
+      "fecha": "2026-11-26T12:43:20.479Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.4,
+      "humedad": 33.7,
+      "iluminacion": 215,
+      "fecha": "2026-11-26T12:43:30.464Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 58.2,
+      "iluminacion": 122,
+      "fecha": "2026-11-26T12:43:30.467Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 67,
+      "iluminacion": 387,
+      "fecha": "2026-11-26T12:43:30.470Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.5,
+      "humedad": 33.3,
+      "iluminacion": 234,
+      "fecha": "2026-11-26T12:43:40.477Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 59.5,
+      "iluminacion": 113,
+      "fecha": "2026-11-26T12:43:40.487Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 67.2,
+      "iluminacion": 371,
+      "fecha": "2026-11-26T12:43:40.494Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 33.3,
+      "iluminacion": 245,
+      "fecha": "2026-11-26T12:43:50.484Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 58.8,
+      "iluminacion": 115,
+      "fecha": "2026-11-26T12:43:50.489Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 67.3,
+      "iluminacion": 382,
+      "fecha": "2026-11-26T12:43:50.494Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 32,
+      "iluminacion": 269,
+      "fecha": "2026-11-26T12:44:00.493Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 59.9,
+      "iluminacion": 91,
+      "fecha": "2026-11-26T12:44:00.529Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 66.7,
+      "iluminacion": 358,
+      "fecha": "2026-11-26T12:44:00.535Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 30.5,
+      "iluminacion": 278,
+      "fecha": "2026-11-26T12:44:10.501Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 59.4,
+      "iluminacion": 88,
+      "fecha": "2026-11-26T12:44:10.506Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 67.8,
+      "iluminacion": 380,
+      "fecha": "2026-11-26T12:44:10.511Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.5,
+      "humedad": 29.3,
+      "iluminacion": 279,
+      "fecha": "2026-11-26T12:44:20.510Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 58.2,
+      "iluminacion": 76,
+      "fecha": "2026-11-26T12:44:20.520Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.1,
+      "humedad": 67.6,
+      "iluminacion": 393,
+      "fecha": "2026-11-26T12:44:20.525Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.3,
+      "humedad": 29.2,
+      "iluminacion": 295,
+      "fecha": "2026-11-26T12:44:30.519Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 56.6,
+      "iluminacion": 72,
+      "fecha": "2026-11-26T12:44:30.527Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.1,
+      "humedad": 68.6,
+      "iluminacion": 392,
+      "fecha": "2026-11-26T12:44:30.533Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.3,
+      "humedad": 29.5,
+      "iluminacion": 273,
+      "fecha": "2026-11-26T12:44:40.527Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.9,
+      "humedad": 56.3,
+      "iluminacion": 77,
+      "fecha": "2026-11-26T12:44:40.533Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 67.2,
+      "iluminacion": 381,
+      "fecha": "2026-11-26T12:44:40.537Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.4,
+      "humedad": 29.2,
+      "iluminacion": 280,
+      "fecha": "2026-11-26T12:44:50.541Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.6,
+      "humedad": 57.9,
+      "iluminacion": 59,
+      "fecha": "2026-11-26T12:44:50.547Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.7,
+      "humedad": 67.4,
+      "iluminacion": 369,
+      "fecha": "2026-11-26T12:44:50.552Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.6,
+      "humedad": 27.7,
+      "iluminacion": 259,
+      "fecha": "2026-11-26T12:45:00.542Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.8,
+      "humedad": 57.9,
+      "iluminacion": 70,
+      "fecha": "2026-11-26T12:45:00.553Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.7,
+      "humedad": 67.7,
+      "iluminacion": 370,
+      "fecha": "2026-11-26T12:45:00.559Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.7,
+      "humedad": 26.2,
+      "iluminacion": 277,
+      "fecha": "2026-11-26T12:45:10.548Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 23.7,
+      "humedad": 56.8,
+      "iluminacion": 50,
+      "fecha": "2026-11-26T12:45:10.553Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 67.6,
+      "iluminacion": 391,
+      "fecha": "2026-11-26T12:45:10.557Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 27,
+      "iluminacion": 271,
+      "fecha": "2026-11-26T12:45:20.548Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24,
+      "humedad": 55.6,
+      "iluminacion": 50,
+      "fecha": "2026-11-26T12:45:20.554Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 67.2,
+      "iluminacion": 383,
+      "fecha": "2026-11-26T12:45:20.557Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24,
+      "humedad": 26.3,
+      "iluminacion": 283,
+      "fecha": "2026-11-26T12:45:30.550Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.2,
+      "humedad": 56.7,
+      "iluminacion": 50,
+      "fecha": "2026-11-26T12:45:30.557Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 68.2,
+      "iluminacion": 405,
+      "fecha": "2026-11-26T12:45:30.562Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 27.1,
+      "iluminacion": 265,
+      "fecha": "2026-11-26T12:45:40.556Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.5,
+      "humedad": 58.5,
+      "iluminacion": 67,
+      "fecha": "2026-11-26T12:45:40.565Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 67.4,
+      "iluminacion": 402,
+      "fecha": "2026-11-26T12:45:40.572Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 28.6,
+      "iluminacion": 268,
+      "fecha": "2026-11-26T12:45:50.569Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.8,
+      "humedad": 56.7,
+      "iluminacion": 62,
+      "fecha": "2026-11-26T12:45:50.613Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 68.4,
+      "iluminacion": 419,
+      "fecha": "2026-11-26T12:45:50.618Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 27.6,
+      "iluminacion": 289,
+      "fecha": "2026-11-26T12:46:00.582Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.7,
+      "humedad": 57.3,
+      "iluminacion": 50,
+      "fecha": "2026-11-26T12:46:00.599Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 67.7,
+      "iluminacion": 430,
+      "fecha": "2026-11-26T12:46:00.605Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 28.3,
+      "iluminacion": 293,
+      "fecha": "2026-11-26T12:46:10.587Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 24.8,
+      "humedad": 55.9,
+      "iluminacion": 72,
+      "fecha": "2026-11-26T12:46:10.592Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 66.5,
+      "iluminacion": 409,
+      "fecha": "2026-11-26T12:46:10.596Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.3,
+      "humedad": 26.4,
+      "iluminacion": 291,
+      "fecha": "2026-11-26T12:46:20.588Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.1,
+      "humedad": 55.8,
+      "iluminacion": 93,
+      "fecha": "2026-11-26T12:46:20.595Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.3,
+      "humedad": 68.2,
+      "iluminacion": 423,
+      "fecha": "2026-11-26T12:46:20.597Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 24.9,
+      "iluminacion": 294,
+      "fecha": "2026-11-26T12:46:30.593Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.4,
+      "humedad": 53.8,
+      "iluminacion": 112,
+      "fecha": "2026-11-26T12:46:30.601Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.3,
+      "humedad": 69.7,
+      "iluminacion": 411,
+      "fecha": "2026-11-26T12:46:30.606Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 25.1,
+      "iluminacion": 314,
+      "fecha": "2026-11-26T12:46:40.609Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.3,
+      "humedad": 53.2,
+      "iluminacion": 117,
+      "fecha": "2026-11-26T12:46:40.631Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 71.7,
+      "iluminacion": 396,
+      "fecha": "2026-11-26T12:46:40.637Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 23.4,
+      "iluminacion": 305,
+      "fecha": "2026-11-26T12:46:50.619Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.2,
+      "humedad": 54.4,
+      "iluminacion": 124,
+      "fecha": "2026-11-26T12:46:50.623Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.3,
+      "humedad": 71.5,
+      "iluminacion": 403,
+      "fecha": "2026-11-26T12:46:50.627Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 22.5,
+      "iluminacion": 307,
+      "fecha": "2026-11-26T12:47:00.630Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.2,
+      "humedad": 52.6,
+      "iluminacion": 136,
+      "fecha": "2026-11-26T12:47:00.654Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 69.5,
+      "iluminacion": 414,
+      "fecha": "2026-11-26T12:47:00.659Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 21.8,
+      "iluminacion": 312,
+      "fecha": "2026-11-26T12:47:10.632Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.1,
+      "humedad": 52.8,
+      "iluminacion": 121,
+      "fecha": "2026-11-26T12:47:10.638Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.9,
+      "humedad": 69.7,
+      "iluminacion": 405,
+      "fecha": "2026-11-26T12:47:10.643Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 20.1,
+      "iluminacion": 289,
+      "fecha": "2026-11-26T12:47:20.642Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.4,
+      "humedad": 52.1,
+      "iluminacion": 100,
+      "fecha": "2026-11-26T12:47:20.690Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.9,
+      "humedad": 69.1,
+      "iluminacion": 405,
+      "fecha": "2026-11-26T12:47:20.696Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24,
+      "humedad": 22,
+      "iluminacion": 279,
+      "fecha": "2026-11-26T12:47:30.649Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.6,
+      "humedad": 53.2,
+      "iluminacion": 122,
+      "fecha": "2026-11-26T12:47:30.655Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.8,
+      "humedad": 69.3,
+      "iluminacion": 417,
+      "fecha": "2026-11-26T12:47:30.659Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24,
+      "humedad": 22.1,
+      "iluminacion": 296,
+      "fecha": "2026-11-26T12:47:40.656Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 52.8,
+      "iluminacion": 123,
+      "fecha": "2026-11-26T12:47:40.663Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 67.4,
+      "iluminacion": 415,
+      "fecha": "2026-11-26T12:47:40.667Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.3,
+      "humedad": 20.3,
+      "iluminacion": 288,
+      "fecha": "2026-11-26T12:47:50.660Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 50.9,
+      "iluminacion": 129,
+      "fecha": "2026-11-26T12:47:50.700Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.9,
+      "humedad": 67.8,
+      "iluminacion": 412,
+      "fecha": "2026-11-26T12:47:50.708Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.4,
+      "humedad": 20,
+      "iluminacion": 289,
+      "fecha": "2026-11-26T12:48:00.667Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 20.2,
+      "iluminacion": 272,
+      "fecha": "2026-11-26T12:48:10.673Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.7,
+      "humedad": 50,
+      "iluminacion": 109,
+      "fecha": "2026-11-26T12:48:10.681Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 67.9,
+      "iluminacion": 430,
+      "fecha": "2026-11-26T12:48:10.689Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.3,
+      "humedad": 20,
+      "iluminacion": 293,
+      "fecha": "2026-11-26T12:48:20.743Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 49.8,
+      "iluminacion": 104,
+      "fecha": "2026-11-26T12:48:20.754Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 68.3,
+      "iluminacion": 453,
+      "fecha": "2026-11-26T12:48:20.758Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.4,
+      "humedad": 20,
+      "iluminacion": 317,
+      "fecha": "2026-11-26T12:48:30.754Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 48,
+      "iluminacion": 89,
+      "fecha": "2026-11-26T12:48:30.759Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 67,
+      "iluminacion": 446,
+      "fecha": "2026-11-26T12:48:30.761Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.5,
+      "humedad": 20,
+      "iluminacion": 327,
+      "fecha": "2026-11-26T12:48:40.758Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 46.8,
+      "iluminacion": 80,
+      "fecha": "2026-11-26T12:48:40.768Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 65.2,
+      "iluminacion": 440,
+      "fecha": "2026-11-26T12:48:40.774Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 20,
+      "iluminacion": 350,
+      "fecha": "2026-11-26T12:48:50.767Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 46,
+      "iluminacion": 94,
+      "fecha": "2026-11-26T12:48:50.777Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 65.3,
+      "iluminacion": 434,
+      "fecha": "2026-11-26T12:48:50.781Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 20.9,
+      "iluminacion": 357,
+      "fecha": "2026-11-26T12:49:00.778Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.5,
+      "humedad": 45.6,
+      "iluminacion": 119,
+      "fecha": "2026-11-26T12:49:00.783Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.3,
+      "humedad": 67,
+      "iluminacion": 414,
+      "fecha": "2026-11-26T12:49:00.791Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.6,
+      "humedad": 20,
+      "iluminacion": 347,
+      "fecha": "2026-11-26T12:49:10.782Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.6,
+      "humedad": 47.3,
+      "iluminacion": 126,
+      "fecha": "2026-11-26T12:49:10.791Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 65.8,
+      "iluminacion": 420,
+      "fecha": "2026-11-26T12:49:10.798Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 20,
+      "iluminacion": 324,
+      "fecha": "2026-11-26T12:49:20.783Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 49.2,
+      "iluminacion": 125,
+      "fecha": "2026-11-26T12:49:20.787Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 67.7,
+      "iluminacion": 420,
+      "fecha": "2026-11-26T12:49:20.790Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 20,
+      "iluminacion": 348,
+      "fecha": "2026-11-26T12:49:30.785Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.6,
+      "humedad": 47.4,
+      "iluminacion": 142,
+      "fecha": "2026-11-26T12:49:30.792Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 68.1,
+      "iluminacion": 402,
+      "fecha": "2026-11-26T12:49:30.797Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 20,
+      "iluminacion": 350,
+      "fecha": "2026-11-26T12:49:40.794Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.3,
+      "humedad": 48.3,
+      "iluminacion": 151,
+      "fecha": "2026-11-26T12:49:40.799Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.7,
+      "humedad": 69.3,
+      "iluminacion": 417,
+      "fecha": "2026-11-26T12:49:40.804Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 20,
+      "iluminacion": 361,
+      "fecha": "2026-11-26T12:49:50.808Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.7,
+      "humedad": 49.8,
+      "iluminacion": 175,
+      "fecha": "2026-11-26T12:49:50.823Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.4,
+      "humedad": 70.1,
+      "iluminacion": 429,
+      "fecha": "2026-11-26T12:49:50.831Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 20.9,
+      "iluminacion": 386,
+      "fecha": "2026-11-26T12:50:00.819Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 48.6,
+      "iluminacion": 185,
+      "fecha": "2026-11-26T12:50:00.823Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.7,
+      "humedad": 68.5,
+      "iluminacion": 448,
+      "fecha": "2026-11-26T12:50:00.827Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.5,
+      "humedad": 21,
+      "iluminacion": 383,
+      "fecha": "2026-11-26T12:50:10.831Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 50,
+      "iluminacion": 174,
+      "fecha": "2026-11-26T12:50:10.855Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 70,
+      "iluminacion": 458,
+      "fecha": "2026-11-26T12:50:10.859Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.3,
+      "humedad": 23,
+      "iluminacion": 408,
+      "fecha": "2026-11-26T12:50:20.841Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 48.3,
+      "iluminacion": 166,
+      "fecha": "2026-11-26T12:50:20.845Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.6,
+      "humedad": 68.6,
+      "iluminacion": 470,
+      "fecha": "2026-11-26T12:50:20.850Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.7,
+      "humedad": 22.4,
+      "iluminacion": 386,
+      "fecha": "2026-11-26T12:50:30.849Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.4,
+      "humedad": 47.8,
+      "iluminacion": 145,
+      "fecha": "2026-11-26T12:50:30.891Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 67.5,
+      "iluminacion": 477,
+      "fecha": "2026-11-26T12:50:30.896Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.7,
+      "humedad": 21.8,
+      "iluminacion": 372,
+      "fecha": "2026-11-26T12:50:40.855Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.3,
+      "humedad": 49.5,
+      "iluminacion": 125,
+      "fecha": "2026-11-26T12:50:40.866Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.4,
+      "humedad": 22.1,
+      "iluminacion": 366,
+      "fecha": "2026-11-26T12:50:50.872Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.7,
+      "humedad": 22.5,
+      "iluminacion": 359,
+      "fecha": "2026-11-26T12:51:00.878Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 47.5,
+      "iluminacion": 127,
+      "fecha": "2026-11-26T12:51:00.882Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 68.4,
+      "iluminacion": 471,
+      "fecha": "2026-11-26T12:51:00.886Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 24,
+      "iluminacion": 381,
+      "fecha": "2026-11-26T12:51:10.882Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.3,
+      "humedad": 47.4,
+      "iluminacion": 115,
+      "fecha": "2026-11-26T12:51:10.896Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 68.2,
+      "iluminacion": 479,
+      "fecha": "2026-11-26T12:51:10.906Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.5,
+      "humedad": 24.2,
+      "iluminacion": 380,
+      "fecha": "2026-11-26T12:51:20.891Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 46.9,
+      "iluminacion": 111,
+      "fecha": "2026-11-26T12:51:20.904Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.2,
+      "humedad": 70.1,
+      "iluminacion": 480,
+      "fecha": "2026-11-26T12:51:20.910Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 23.6,
+      "iluminacion": 377,
+      "fecha": "2026-11-26T12:51:30.902Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.3,
+      "humedad": 45.8,
+      "iluminacion": 136,
+      "fecha": "2026-11-26T12:51:30.908Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 70,
+      "iluminacion": 464,
+      "fecha": "2026-11-26T12:51:30.912Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 23.4,
+      "iluminacion": 397,
+      "fecha": "2026-11-26T12:51:40.916Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26,
+      "humedad": 46,
+      "iluminacion": 160,
+      "fecha": "2026-11-26T12:51:40.922Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 70.9,
+      "iluminacion": 475,
+      "fecha": "2026-11-26T12:51:40.927Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 23.1,
+      "iluminacion": 411,
+      "fecha": "2026-11-26T12:51:50.921Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.7,
+      "humedad": 46,
+      "iluminacion": 154,
+      "fecha": "2026-11-26T12:51:50.929Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 71.8,
+      "iluminacion": 475,
+      "fecha": "2026-11-26T12:51:50.934Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.5,
+      "humedad": 24.5,
+      "iluminacion": 416,
+      "fecha": "2026-11-26T12:52:00.927Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.5,
+      "humedad": 46.3,
+      "iluminacion": 140,
+      "fecha": "2026-11-26T12:52:00.962Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 72.1,
+      "iluminacion": 469,
+      "fecha": "2026-11-26T12:52:00.968Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.2,
+      "humedad": 23.8,
+      "iluminacion": 409,
+      "fecha": "2026-11-26T12:52:10.930Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 48.1,
+      "iluminacion": 132,
+      "fecha": "2026-11-26T12:52:10.937Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 73.1,
+      "iluminacion": 473,
+      "fecha": "2026-11-26T12:52:10.942Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24.1,
+      "humedad": 22,
+      "iluminacion": 426,
+      "fecha": "2026-11-26T12:52:20.944Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 47.1,
+      "iluminacion": 133,
+      "fecha": "2026-11-26T12:52:20.953Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 75.1,
+      "iluminacion": 463,
+      "fecha": "2026-11-26T12:52:20.956Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24,
+      "humedad": 22.4,
+      "iluminacion": 447,
+      "fecha": "2026-11-26T12:52:30.957Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 47.9,
+      "iluminacion": 153,
+      "fecha": "2026-11-26T12:52:30.962Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 75.5,
+      "iluminacion": 476,
+      "fecha": "2026-11-26T12:52:30.966Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 21.2,
+      "iluminacion": 432,
+      "fecha": "2026-11-26T12:52:40.968Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 47.7,
+      "iluminacion": 129,
+      "fecha": "2026-11-26T12:52:40.981Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 74.4,
+      "iluminacion": 491,
+      "fecha": "2026-11-26T12:52:40.986Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.7,
+      "humedad": 20.2,
+      "iluminacion": 426,
+      "fecha": "2026-11-26T12:52:50.975Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 46.5,
+      "iluminacion": 114,
+      "fecha": "2026-11-26T12:52:50.980Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.2,
+      "humedad": 74.6,
+      "iluminacion": 507,
+      "fecha": "2026-11-26T12:52:50.987Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.6,
+      "humedad": 20.3,
+      "iluminacion": 432,
+      "fecha": "2026-11-26T12:53:00.990Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 48,
+      "iluminacion": 116,
+      "fecha": "2026-11-26T12:53:00.995Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.9,
+      "humedad": 73.9,
+      "iluminacion": 497,
+      "fecha": "2026-11-26T12:53:00.997Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24,
+      "humedad": 20,
+      "iluminacion": 413,
+      "fecha": "2026-11-26T12:53:11.002Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 49.3,
+      "iluminacion": 123,
+      "fecha": "2026-11-26T12:53:11.007Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 73.1,
+      "iluminacion": 489,
+      "fecha": "2026-11-26T12:53:11.014Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 20.7,
+      "iluminacion": 420,
+      "fecha": "2026-11-26T12:53:21.007Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 48.4,
+      "iluminacion": 144,
+      "fecha": "2026-11-26T12:53:21.012Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 74.6,
+      "iluminacion": 493,
+      "fecha": "2026-11-26T12:53:21.017Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 20.9,
+      "iluminacion": 432,
+      "fecha": "2026-11-26T12:53:31.021Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.3,
+      "humedad": 49.8,
+      "iluminacion": 141,
+      "fecha": "2026-11-26T12:53:31.039Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 74,
+      "iluminacion": 486,
+      "fecha": "2026-11-26T12:53:31.045Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 22,
+      "iluminacion": 420,
+      "fecha": "2026-11-26T12:53:41.036Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.4,
+      "humedad": 50.5,
+      "iluminacion": 159,
+      "fecha": "2026-11-26T12:53:41.042Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 72.5,
+      "iluminacion": 500,
+      "fecha": "2026-11-26T12:53:41.046Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24,
+      "humedad": 21.6,
+      "iluminacion": 435,
+      "fecha": "2026-11-26T12:53:51.049Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 51.2,
+      "iluminacion": 182,
+      "fecha": "2026-11-26T12:53:51.059Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.8,
+      "humedad": 73.3,
+      "iluminacion": 483,
+      "fecha": "2026-11-26T12:53:51.067Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.8,
+      "humedad": 20.1,
+      "iluminacion": 421,
+      "fecha": "2026-11-26T12:54:01.061Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 50.5,
+      "iluminacion": 194,
+      "fecha": "2026-11-26T12:54:01.066Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.8,
+      "humedad": 72.3,
+      "iluminacion": 478,
+      "fecha": "2026-11-26T12:54:01.071Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.7,
+      "humedad": 21,
+      "iluminacion": 443,
+      "fecha": "2026-11-26T12:54:11.070Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 50.8,
+      "iluminacion": 183,
+      "fecha": "2026-11-26T12:54:11.073Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 72.1,
+      "iluminacion": 454,
+      "fecha": "2026-11-26T12:54:11.075Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.5,
+      "humedad": 20,
+      "iluminacion": 426,
+      "fecha": "2026-11-26T12:54:21.071Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.6,
+      "humedad": 52.4,
+      "iluminacion": 161,
+      "fecha": "2026-11-26T12:54:21.077Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 72.9,
+      "iluminacion": 435,
+      "fecha": "2026-11-26T12:54:21.083Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.4,
+      "humedad": 20,
+      "iluminacion": 427,
+      "fecha": "2026-11-26T12:54:31.084Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.9,
+      "humedad": 51.2,
+      "iluminacion": 169,
+      "fecha": "2026-11-26T12:54:31.088Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.2,
+      "humedad": 74.1,
+      "iluminacion": 455,
+      "fecha": "2026-11-26T12:54:31.091Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.5,
+      "humedad": 20.9,
+      "iluminacion": 440,
+      "fecha": "2026-11-26T12:54:41.093Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.8,
+      "humedad": 49.7,
+      "iluminacion": 160,
+      "fecha": "2026-11-26T12:54:41.099Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.6,
+      "humedad": 73,
+      "iluminacion": 477,
+      "fecha": "2026-11-26T12:54:41.107Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.6,
+      "humedad": 21.8,
+      "iluminacion": 422,
+      "fecha": "2026-11-26T12:54:51.105Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 51.6,
+      "iluminacion": 158,
+      "fecha": "2026-11-26T12:54:51.109Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.7,
+      "humedad": 73.9,
+      "iluminacion": 452,
+      "fecha": "2026-11-26T12:54:51.113Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.3,
+      "humedad": 23.3,
+      "iluminacion": 439,
+      "fecha": "2026-11-26T12:55:01.118Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.4,
+      "humedad": 51.6,
+      "iluminacion": 151,
+      "fecha": "2026-11-26T12:55:01.120Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.7,
+      "humedad": 72.4,
+      "iluminacion": 454,
+      "fecha": "2026-11-26T12:55:01.122Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.2,
+      "humedad": 22.3,
+      "iluminacion": 451,
+      "fecha": "2026-11-26T12:55:11.130Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.7,
+      "humedad": 50.3,
+      "iluminacion": 146,
+      "fecha": "2026-11-26T12:55:11.135Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.8,
+      "humedad": 73.9,
+      "iluminacion": 435,
+      "fecha": "2026-11-26T12:55:11.140Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.1,
+      "humedad": 21.3,
+      "iluminacion": 436,
+      "fecha": "2026-11-26T12:55:21.143Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.1,
+      "humedad": 50,
+      "iluminacion": 142,
+      "fecha": "2026-11-26T12:55:21.148Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.7,
+      "humedad": 74.9,
+      "iluminacion": 447,
+      "fecha": "2026-11-26T12:55:21.152Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.5,
+      "humedad": 22.5,
+      "iluminacion": 422,
+      "fecha": "2026-11-26T12:55:31.146Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.4,
+      "humedad": 51.7,
+      "iluminacion": 135,
+      "fecha": "2026-11-26T12:55:31.152Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.6,
+      "humedad": 75.7,
+      "iluminacion": 455,
+      "fecha": "2026-11-26T12:55:31.157Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.6,
+      "humedad": 22,
+      "iluminacion": 401,
+      "fecha": "2026-11-26T12:55:41.159Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.7,
+      "humedad": 49.7,
+      "iluminacion": 159,
+      "fecha": "2026-11-26T12:55:41.167Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.8,
+      "humedad": 76.7,
+      "iluminacion": 473,
+      "fecha": "2026-11-26T12:55:41.175Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.3,
+      "humedad": 23,
+      "iluminacion": 393,
+      "fecha": "2026-11-26T12:55:51.166Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28,
+      "humedad": 48.1,
+      "iluminacion": 156,
+      "fecha": "2026-11-26T12:55:51.173Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.9,
+      "humedad": 78.6,
+      "iluminacion": 496,
+      "fecha": "2026-11-26T12:55:51.178Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.6,
+      "humedad": 21.8,
+      "iluminacion": 390,
+      "fecha": "2026-11-26T12:56:01.177Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.4,
+      "humedad": 46.3,
+      "iluminacion": 161,
+      "fecha": "2026-11-26T12:56:01.181Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.7,
+      "humedad": 77,
+      "iluminacion": 483,
+      "fecha": "2026-11-26T12:56:01.185Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 24,
+      "humedad": 22,
+      "iluminacion": 404,
+      "fecha": "2026-11-26T12:56:11.189Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.6,
+      "humedad": 46.6,
+      "iluminacion": 170,
+      "fecha": "2026-11-26T12:56:11.206Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.7,
+      "humedad": 75.8,
+      "iluminacion": 476,
+      "fecha": "2026-11-26T12:56:11.210Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.9,
+      "humedad": 23.9,
+      "iluminacion": 399,
+      "fecha": "2026-11-26T12:56:21.202Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.6,
+      "humedad": 46.6,
+      "iluminacion": 169,
+      "fecha": "2026-11-26T12:56:21.207Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.4,
+      "humedad": 76.1,
+      "iluminacion": 462,
+      "fecha": "2026-11-26T12:56:21.212Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.6,
+      "humedad": 24.8,
+      "iluminacion": 389,
+      "fecha": "2026-11-26T12:56:31.217Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.9,
+      "humedad": 45.1,
+      "iluminacion": 169,
+      "fecha": "2026-11-26T12:56:31.230Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.5,
+      "humedad": 75.1,
+      "iluminacion": 455,
+      "fecha": "2026-11-26T12:56:31.235Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.4,
+      "humedad": 25,
+      "iluminacion": 398,
+      "fecha": "2026-11-26T12:56:41.216Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.2,
+      "humedad": 45.6,
+      "iluminacion": 177,
+      "fecha": "2026-11-26T12:56:41.221Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.4,
+      "humedad": 73.2,
+      "iluminacion": 445,
+      "fecha": "2026-11-26T12:56:41.259Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 23.2,
+      "humedad": 24.4,
+      "iluminacion": 398,
+      "fecha": "2026-11-26T12:56:51.228Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.5,
+      "humedad": 45.1,
+      "iluminacion": 177,
+      "fecha": "2026-11-26T12:56:51.265Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.3,
+      "humedad": 72,
+      "iluminacion": 439,
+      "fecha": "2026-11-26T12:56:51.277Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 22.9,
+      "humedad": 23.2,
+      "iluminacion": 409,
+      "fecha": "2026-11-26T12:57:01.229Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.8,
+      "humedad": 46.3,
+      "iluminacion": 173,
+      "fecha": "2026-11-26T12:57:01.234Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.3,
+      "humedad": 70.2,
+      "iluminacion": 459,
+      "fecha": "2026-11-26T12:57:01.239Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 22.5,
+      "humedad": 22.5,
+      "iluminacion": 407,
+      "fecha": "2026-11-26T12:57:11.263Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.9,
+      "humedad": 44.6,
+      "iluminacion": 194,
+      "fecha": "2026-11-26T12:57:11.267Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 70.3,
+      "iluminacion": 476,
+      "fecha": "2026-11-26T12:57:11.271Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 22.8,
+      "humedad": 23.5,
+      "iluminacion": 398,
+      "fecha": "2026-11-26T12:57:21.264Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 30,
+      "humedad": 45.4,
+      "iluminacion": 181,
+      "fecha": "2026-11-26T12:57:21.270Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 69.7,
+      "iluminacion": 475,
+      "fecha": "2026-11-26T12:57:21.276Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 22.5,
+      "humedad": 22.4,
+      "iluminacion": 409,
+      "fecha": "2026-11-26T12:57:31.270Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.7,
+      "humedad": 45.2,
+      "iluminacion": 163,
+      "fecha": "2026-11-26T12:57:31.278Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 71,
+      "iluminacion": 456,
+      "fecha": "2026-11-26T12:57:31.284Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 22.5,
+      "humedad": 21.8,
+      "iluminacion": 432,
+      "fecha": "2026-11-26T12:57:41.278Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.7,
+      "humedad": 44.9,
+      "iluminacion": 159,
+      "fecha": "2026-11-26T12:57:41.289Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 70.1,
+      "iluminacion": 441,
+      "fecha": "2026-11-26T12:57:41.295Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 22.2,
+      "humedad": 23,
+      "iluminacion": 455,
+      "fecha": "2026-11-26T12:57:51.284Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.8,
+      "humedad": 43.4,
+      "iluminacion": 167,
+      "fecha": "2026-11-26T12:57:51.332Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 70.5,
+      "iluminacion": 455,
+      "fecha": "2026-11-26T12:57:51.340Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 22,
+      "humedad": 24.8,
+      "iluminacion": 449,
+      "fecha": "2026-11-26T12:58:01.289Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.8,
+      "humedad": 44.2,
+      "iluminacion": 165,
+      "fecha": "2026-11-26T12:58:01.298Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 70.9,
+      "iluminacion": 451,
+      "fecha": "2026-11-26T12:58:01.334Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 21.7,
+      "humedad": 23.5,
+      "iluminacion": 455,
+      "fecha": "2026-11-26T12:58:11.302Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.5,
+      "humedad": 45.8,
+      "iluminacion": 172,
+      "fecha": "2026-11-26T12:58:11.350Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.9,
+      "humedad": 69.6,
+      "iluminacion": 466,
+      "fecha": "2026-11-26T12:58:11.355Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 21.3,
+      "humedad": 23.4,
+      "iluminacion": 479,
+      "fecha": "2026-11-26T12:58:21.315Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.3,
+      "humedad": 44.5,
+      "iluminacion": 165,
+      "fecha": "2026-11-26T12:58:21.324Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 70.3,
+      "iluminacion": 489,
+      "fecha": "2026-11-26T12:58:21.331Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.9,
+      "humedad": 21.9,
+      "iluminacion": 486,
+      "fecha": "2026-11-26T12:58:31.322Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.9,
+      "humedad": 42.7,
+      "iluminacion": 175,
+      "fecha": "2026-11-26T12:58:31.330Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.2,
+      "humedad": 68.7,
+      "iluminacion": 480,
+      "fecha": "2026-11-26T12:58:31.336Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.6,
+      "humedad": 23.5,
+      "iluminacion": 490,
+      "fecha": "2026-11-26T12:58:41.333Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.7,
+      "humedad": 42.9,
+      "iluminacion": 165,
+      "fecha": "2026-11-26T12:58:41.344Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 67.6,
+      "iluminacion": 488,
+      "fecha": "2026-11-26T12:58:41.352Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.8,
+      "humedad": 24.8,
+      "iluminacion": 490,
+      "fecha": "2026-11-26T12:58:51.343Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.4,
+      "humedad": 42.1,
+      "iluminacion": 184,
+      "fecha": "2026-11-26T12:58:51.348Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.2,
+      "humedad": 67.8,
+      "iluminacion": 481,
+      "fecha": "2026-11-26T12:58:51.355Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.7,
+      "humedad": 24.8,
+      "iluminacion": 494,
+      "fecha": "2026-11-26T12:59:01.353Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.5,
+      "humedad": 42.6,
+      "iluminacion": 176,
+      "fecha": "2026-11-26T12:59:01.358Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.2,
+      "humedad": 66.6,
+      "iluminacion": 465,
+      "fecha": "2026-11-26T12:59:01.363Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.7,
+      "humedad": 26.5,
+      "iluminacion": 476,
+      "fecha": "2026-11-26T12:59:11.364Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.8,
+      "humedad": 40.8,
+      "iluminacion": 158,
+      "fecha": "2026-11-26T12:59:11.369Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 66.2,
+      "iluminacion": 488,
+      "fecha": "2026-11-26T12:59:11.375Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.5,
+      "humedad": 24.7,
+      "iluminacion": 481,
+      "fecha": "2026-11-26T12:59:21.376Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29,
+      "humedad": 40,
+      "iluminacion": 168,
+      "fecha": "2026-11-26T12:59:21.382Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.2,
+      "humedad": 65.4,
+      "iluminacion": 497,
+      "fecha": "2026-11-26T12:59:21.387Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.2,
+      "humedad": 24.4,
+      "iluminacion": 494,
+      "fecha": "2026-11-26T12:59:31.378Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.9,
+      "humedad": 40.5,
+      "iluminacion": 145,
+      "fecha": "2026-11-26T12:59:31.383Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 65,
+      "iluminacion": 509,
+      "fecha": "2026-11-26T12:59:31.388Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20,
+      "humedad": 24.6,
+      "iluminacion": 491,
+      "fecha": "2026-11-26T12:59:41.391Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.7,
+      "humedad": 40.1,
+      "iluminacion": 161,
+      "fecha": "2026-11-26T12:59:41.396Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.7,
+      "humedad": 24.4,
+      "iluminacion": 485,
+      "fecha": "2026-11-26T12:59:51.405Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.6,
+      "humedad": 39.2,
+      "iluminacion": 172,
+      "fecha": "2026-11-26T12:59:51.412Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.8,
+      "humedad": 66.6,
+      "iluminacion": 513,
+      "fecha": "2026-11-26T12:59:51.415Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20,
+      "humedad": 24.1,
+      "iluminacion": 499,
+      "fecha": "2026-11-26T13:00:01.411Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.4,
+      "humedad": 40.9,
+      "iluminacion": 197,
+      "fecha": "2026-11-26T13:00:01.417Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 65.1,
+      "iluminacion": 493,
+      "fecha": "2026-11-26T13:00:01.422Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20.3,
+      "humedad": 24.1,
+      "iluminacion": 510,
+      "fecha": "2026-11-26T13:00:11.424Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.3,
+      "humedad": 42.1,
+      "iluminacion": 210,
+      "fecha": "2026-11-26T13:00:11.430Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 65.7,
+      "iluminacion": 505,
+      "fecha": "2026-11-26T13:00:11.435Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20,
+      "humedad": 26,
+      "iluminacion": 486,
+      "fecha": "2026-11-26T13:00:21.432Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.4,
+      "humedad": 44.1,
+      "iluminacion": 207,
+      "fecha": "2026-11-26T13:00:21.439Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 67.1,
+      "iluminacion": 511,
+      "fecha": "2026-11-26T13:00:21.444Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.9,
+      "humedad": 26.7,
+      "iluminacion": 498,
+      "fecha": "2026-11-26T13:00:31.435Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.4,
+      "humedad": 44.8,
+      "iluminacion": 209,
+      "fecha": "2026-11-26T13:00:31.439Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 65.7,
+      "iluminacion": 520,
+      "fecha": "2026-11-26T13:00:31.442Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.8,
+      "humedad": 27.7,
+      "iluminacion": 481,
+      "fecha": "2026-11-26T13:00:41.449Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.1,
+      "humedad": 45.6,
+      "iluminacion": 225,
+      "fecha": "2026-11-26T13:00:41.458Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.6,
+      "humedad": 29.7,
+      "iluminacion": 457,
+      "fecha": "2026-11-26T13:00:51.489Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.9,
+      "humedad": 45,
+      "iluminacion": 225,
+      "fecha": "2026-11-26T13:00:51.543Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 65.5,
+      "iluminacion": 511,
+      "fecha": "2026-11-26T13:00:51.547Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.5,
+      "humedad": 28.4,
+      "iluminacion": 435,
+      "fecha": "2026-11-26T13:01:01.491Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.6,
+      "humedad": 44.1,
+      "iluminacion": 222,
+      "fecha": "2026-11-26T13:01:01.499Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 64.1,
+      "iluminacion": 534,
+      "fecha": "2026-11-26T13:01:01.507Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.8,
+      "humedad": 27.7,
+      "iluminacion": 431,
+      "fecha": "2026-11-26T13:01:11.493Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.7,
+      "humedad": 43.6,
+      "iluminacion": 227,
+      "fecha": "2026-11-26T13:01:11.498Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.3,
+      "humedad": 65,
+      "iluminacion": 533,
+      "fecha": "2026-11-26T13:01:11.502Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.7,
+      "humedad": 28.9,
+      "iluminacion": 438,
+      "fecha": "2026-11-26T13:01:21.504Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.8,
+      "humedad": 43.6,
+      "iluminacion": 248,
+      "fecha": "2026-11-26T13:01:21.541Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.9,
+      "humedad": 64.6,
+      "iluminacion": 517,
+      "fecha": "2026-11-26T13:01:21.548Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.5,
+      "humedad": 29.4,
+      "iluminacion": 459,
+      "fecha": "2026-11-26T13:01:31.516Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.1,
+      "humedad": 45.4,
+      "iluminacion": 250,
+      "fecha": "2026-11-26T13:01:31.521Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 66.4,
+      "iluminacion": 519,
+      "fecha": "2026-11-26T13:01:31.526Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 28.9,
+      "iluminacion": 456,
+      "fecha": "2026-11-26T13:01:41.526Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.4,
+      "humedad": 46,
+      "iluminacion": 272,
+      "fecha": "2026-11-26T13:01:41.535Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 65,
+      "iluminacion": 532,
+      "fecha": "2026-11-26T13:01:41.542Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.3,
+      "humedad": 30.5,
+      "iluminacion": 436,
+      "fecha": "2026-11-26T13:01:51.540Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.8,
+      "humedad": 45.6,
+      "iluminacion": 289,
+      "fecha": "2026-11-26T13:01:51.550Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.3,
+      "humedad": 63.7,
+      "iluminacion": 515,
+      "fecha": "2026-11-26T13:01:51.558Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.7,
+      "humedad": 31.5,
+      "iluminacion": 435,
+      "fecha": "2026-11-26T13:02:01.541Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.1,
+      "humedad": 45.1,
+      "iluminacion": 265,
+      "fecha": "2026-11-26T13:02:01.552Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 62.7,
+      "iluminacion": 513,
+      "fecha": "2026-11-26T13:02:01.561Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.9,
+      "humedad": 31.1,
+      "iluminacion": 454,
+      "fecha": "2026-11-26T13:02:11.555Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.5,
+      "humedad": 46.5,
+      "iluminacion": 254,
+      "fecha": "2026-11-26T13:02:11.561Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 63,
+      "iluminacion": 500,
+      "fecha": "2026-11-26T13:02:11.568Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.9,
+      "humedad": 32.8,
+      "iluminacion": 461,
+      "fecha": "2026-11-26T13:02:21.564Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 29.3,
+      "humedad": 46.2,
+      "iluminacion": 258,
+      "fecha": "2026-11-26T13:02:21.572Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.7,
+      "humedad": 61.2,
+      "iluminacion": 514,
+      "fecha": "2026-11-26T13:02:21.577Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.6,
+      "humedad": 32.3,
+      "iluminacion": 473,
+      "fecha": "2026-11-26T13:02:31.573Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.9,
+      "humedad": 44.7,
+      "iluminacion": 240,
+      "fecha": "2026-11-26T13:02:31.580Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 59.7,
+      "iluminacion": 539,
+      "fecha": "2026-11-26T13:02:31.589Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.6,
+      "humedad": 33.5,
+      "iluminacion": 497,
+      "fecha": "2026-11-26T13:02:41.577Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.5,
+      "humedad": 43,
+      "iluminacion": 216,
+      "fecha": "2026-11-26T13:02:41.584Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.6,
+      "humedad": 60.6,
+      "iluminacion": 543,
+      "fecha": "2026-11-26T13:02:41.631Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.4,
+      "humedad": 34.1,
+      "iluminacion": 498,
+      "fecha": "2026-11-26T13:02:51.578Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.8,
+      "humedad": 43.6,
+      "iluminacion": 196,
+      "fecha": "2026-11-26T13:02:51.626Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 59.4,
+      "iluminacion": 558,
+      "fecha": "2026-11-26T13:02:51.633Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 33.4,
+      "iluminacion": 481,
+      "fecha": "2026-11-26T13:03:01.583Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.4,
+      "humedad": 45,
+      "iluminacion": 218,
+      "fecha": "2026-11-26T13:03:01.597Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 57.7,
+      "iluminacion": 547,
+      "fecha": "2026-11-26T13:03:01.603Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 35.4,
+      "iluminacion": 463,
+      "fecha": "2026-11-26T13:03:11.600Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.5,
+      "humedad": 43.7,
+      "iluminacion": 195,
+      "fecha": "2026-11-26T13:03:11.622Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.6,
+      "humedad": 58.8,
+      "iluminacion": 566,
+      "fecha": "2026-11-26T13:03:11.630Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.8,
+      "humedad": 33.8,
+      "iluminacion": 478,
+      "fecha": "2026-11-26T13:03:21.603Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.8,
+      "humedad": 42.2,
+      "iluminacion": 206,
+      "fecha": "2026-11-26T13:03:21.650Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.9,
+      "humedad": 58.8,
+      "iluminacion": 569,
+      "fecha": "2026-11-26T13:03:21.657Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.7,
+      "humedad": 34,
+      "iluminacion": 495,
+      "fecha": "2026-11-26T13:03:31.608Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.5,
+      "humedad": 44.2,
+      "iluminacion": 205,
+      "fecha": "2026-11-26T13:03:31.617Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.7,
+      "humedad": 57,
+      "iluminacion": 566,
+      "fecha": "2026-11-26T13:03:31.623Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 34.5,
+      "iluminacion": 518,
+      "fecha": "2026-11-26T13:33:44.540Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.1,
+      "humedad": 45,
+      "iluminacion": 208,
+      "fecha": "2026-11-26T13:33:44.559Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 56.6,
+      "iluminacion": 564,
+      "fecha": "2026-11-26T13:33:44.562Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.3,
+      "humedad": 36.5,
+      "iluminacion": 541,
+      "fecha": "2026-11-26T13:33:54.549Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 28.2,
+      "humedad": 45,
+      "iluminacion": 232,
+      "fecha": "2026-11-26T13:33:54.559Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.5,
+      "humedad": 57.6,
+      "iluminacion": 546,
+      "fecha": "2026-11-26T13:33:54.566Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 35.1,
+      "iluminacion": 542,
+      "fecha": "2026-11-26T13:34:04.551Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.8,
+      "humedad": 45.6,
+      "iluminacion": 232,
+      "fecha": "2026-11-26T13:34:04.563Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 56.9,
+      "iluminacion": 565,
+      "fecha": "2026-11-26T13:34:04.572Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.4,
+      "humedad": 36.1,
+      "iluminacion": 533,
+      "fecha": "2026-11-26T13:34:14.559Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.7,
+      "humedad": 44.1,
+      "iluminacion": 222,
+      "fecha": "2026-11-26T13:34:14.567Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 57.8,
+      "iluminacion": 549,
+      "fecha": "2026-11-26T13:34:14.575Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.7,
+      "humedad": 38.1,
+      "iluminacion": 535,
+      "fecha": "2026-11-26T13:34:24.561Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.5,
+      "humedad": 44.1,
+      "iluminacion": 243,
+      "fecha": "2026-11-26T13:34:24.573Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 57.8,
+      "iluminacion": 556,
+      "fecha": "2026-11-26T13:34:24.580Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.8,
+      "humedad": 36.9,
+      "iluminacion": 534,
+      "fecha": "2026-11-26T13:34:34.567Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 43.5,
+      "iluminacion": 262,
+      "fecha": "2026-11-26T13:34:34.574Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.5,
+      "humedad": 55.9,
+      "iluminacion": 551,
+      "fecha": "2026-11-26T13:34:34.578Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.8,
+      "humedad": 37.5,
+      "iluminacion": 529,
+      "fecha": "2026-11-26T13:34:44.578Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 44.7,
+      "iluminacion": 264,
+      "fecha": "2026-11-26T13:34:44.589Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 55.6,
+      "iluminacion": 537,
+      "fecha": "2026-11-26T13:34:44.598Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.4,
+      "humedad": 36.9,
+      "iluminacion": 545,
+      "fecha": "2026-11-26T13:34:54.584Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 43.3,
+      "iluminacion": 242,
+      "fecha": "2026-11-26T13:34:54.594Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29,
+      "humedad": 55.3,
+      "iluminacion": 517,
+      "fecha": "2026-11-26T13:34:54.604Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.7,
+      "humedad": 35,
+      "iluminacion": 544,
+      "fecha": "2026-11-26T13:35:04.597Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.3,
+      "humedad": 43.6,
+      "iluminacion": 253,
+      "fecha": "2026-11-26T13:35:04.606Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 55.9,
+      "iluminacion": 542,
+      "fecha": "2026-11-26T13:35:04.613Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.4,
+      "humedad": 35,
+      "iluminacion": 521,
+      "fecha": "2026-11-26T13:35:14.612Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.9,
+      "humedad": 44.2,
+      "iluminacion": 249,
+      "fecha": "2026-11-26T13:35:14.620Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 55.9,
+      "iluminacion": 541,
+      "fecha": "2026-11-26T13:35:14.628Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.2,
+      "humedad": 35.1,
+      "iluminacion": 535,
+      "fecha": "2026-11-26T13:35:24.624Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 34.3,
+      "iluminacion": 545,
+      "fecha": "2026-11-26T13:35:34.626Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.9,
+      "humedad": 42.5,
+      "iluminacion": 269,
+      "fecha": "2026-11-26T13:35:34.634Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 55.9,
+      "iluminacion": 531,
+      "fecha": "2026-11-26T13:35:34.642Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.7,
+      "humedad": 32.7,
+      "iluminacion": 536,
+      "fecha": "2026-11-26T13:35:44.638Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.9,
+      "humedad": 41.8,
+      "iluminacion": 258,
+      "fecha": "2026-11-26T13:35:44.647Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 56.8,
+      "iluminacion": 538,
+      "fecha": "2026-11-26T13:35:44.655Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.4,
+      "humedad": 32.3,
+      "iluminacion": 539,
+      "fecha": "2026-11-26T13:35:54.644Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27,
+      "humedad": 43.3,
+      "iluminacion": 273,
+      "fecha": "2026-11-26T13:35:54.653Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.8,
+      "humedad": 58.5,
+      "iluminacion": 549,
+      "fecha": "2026-11-26T13:35:54.661Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.5,
+      "humedad": 32.7,
+      "iluminacion": 544,
+      "fecha": "2026-11-26T13:36:04.644Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 41.5,
+      "iluminacion": 261,
+      "fecha": "2026-11-26T13:36:04.656Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 58.2,
+      "iluminacion": 550,
+      "fecha": "2026-11-26T13:36:04.669Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.2,
+      "humedad": 31.9,
+      "iluminacion": 542,
+      "fecha": "2026-11-26T13:37:47.675Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 41,
+      "iluminacion": 254,
+      "fecha": "2026-11-26T13:37:47.695Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.9,
+      "humedad": 59.9,
+      "iluminacion": 573,
+      "fecha": "2026-11-26T13:37:47.707Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18,
+      "humedad": 33.5,
+      "iluminacion": 548,
+      "fecha": "2026-11-26T13:37:57.655Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27,
+      "humedad": 39.4,
+      "iluminacion": 259,
+      "fecha": "2026-11-26T13:37:57.660Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 58.6,
+      "iluminacion": 582,
+      "fecha": "2026-11-26T13:37:57.665Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.2,
+      "humedad": 32.9,
+      "iluminacion": 565,
+      "fecha": "2026-11-26T13:38:07.663Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 38.6,
+      "iluminacion": 252,
+      "fecha": "2026-11-26T13:38:07.673Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.4,
+      "humedad": 58.6,
+      "iluminacion": 604,
+      "fecha": "2026-11-26T13:38:07.682Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.1,
+      "humedad": 31.5,
+      "iluminacion": 566,
+      "fecha": "2026-11-26T13:38:17.664Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 39.1,
+      "iluminacion": 246,
+      "fecha": "2026-11-26T13:38:17.680Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.7,
+      "humedad": 59.9,
+      "iluminacion": 582,
+      "fecha": "2026-11-26T13:38:17.693Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.4,
+      "humedad": 30.4,
+      "iluminacion": 557,
+      "fecha": "2026-11-26T13:38:27.678Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.8,
+      "humedad": 38.9,
+      "iluminacion": 241,
+      "fecha": "2026-11-26T13:38:27.687Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.5,
+      "humedad": 58.6,
+      "iluminacion": 586,
+      "fecha": "2026-11-26T13:38:27.696Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.4,
+      "humedad": 32.2,
+      "iluminacion": 555,
+      "fecha": "2026-11-26T13:38:37.687Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 37.8,
+      "iluminacion": 249,
+      "fecha": "2026-11-26T13:38:37.730Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 58.9,
+      "iluminacion": 596,
+      "fecha": "2026-11-26T13:38:37.747Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.2,
+      "humedad": 32,
+      "iluminacion": 567,
+      "fecha": "2026-11-26T13:38:47.687Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 37.7,
+      "iluminacion": 265,
+      "fecha": "2026-11-26T13:38:47.693Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 57,
+      "iluminacion": 603,
+      "fecha": "2026-11-26T13:38:47.702Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18,
+      "humedad": 30.4,
+      "iluminacion": 589,
+      "fecha": "2026-11-26T13:38:57.687Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.7,
+      "humedad": 37.7,
+      "iluminacion": 264,
+      "fecha": "2026-11-26T13:38:57.696Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 56,
+      "iluminacion": 616,
+      "fecha": "2026-11-26T13:38:57.702Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.1,
+      "humedad": 30,
+      "iluminacion": 607,
+      "fecha": "2026-11-26T13:39:07.696Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.4,
+      "humedad": 37.6,
+      "iluminacion": 262,
+      "fecha": "2026-11-26T13:39:07.706Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 56.4,
+      "iluminacion": 614,
+      "fecha": "2026-11-26T13:39:07.714Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.1,
+      "humedad": 30.9,
+      "iluminacion": 589,
+      "fecha": "2026-11-26T13:39:17.697Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.3,
+      "humedad": 37.8,
+      "iluminacion": 245,
+      "fecha": "2026-11-26T13:39:17.708Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.5,
+      "humedad": 54.6,
+      "iluminacion": 614,
+      "fecha": "2026-11-26T13:39:17.714Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.4,
+      "humedad": 30.2,
+      "iluminacion": 609,
+      "fecha": "2026-11-26T13:39:27.698Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 36.4,
+      "iluminacion": 264,
+      "fecha": "2026-11-26T13:39:27.709Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 56.4,
+      "iluminacion": 634,
+      "fecha": "2026-11-26T13:39:27.715Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.5,
+      "humedad": 31.7,
+      "iluminacion": 628,
+      "fecha": "2026-11-26T13:39:37.710Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 34.5,
+      "iluminacion": 270,
+      "fecha": "2026-11-26T13:39:37.719Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 56.1,
+      "iluminacion": 632,
+      "fecha": "2026-11-26T13:39:37.729Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 31.7,
+      "iluminacion": 636,
+      "fecha": "2026-11-26T13:39:47.720Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26,
+      "humedad": 35.4,
+      "iluminacion": 279,
+      "fecha": "2026-11-26T13:39:47.732Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 55.6,
+      "iluminacion": 637,
+      "fecha": "2026-11-26T13:39:47.745Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.2,
+      "humedad": 30.6,
+      "iluminacion": 624,
+      "fecha": "2026-11-26T13:39:57.721Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 33.4,
+      "iluminacion": 270,
+      "fecha": "2026-11-26T13:39:57.728Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.2,
+      "humedad": 55.3,
+      "iluminacion": 634,
+      "fecha": "2026-11-26T13:39:57.734Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19,
+      "humedad": 31,
+      "iluminacion": 603,
+      "fecha": "2026-11-26T13:40:07.733Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 32.3,
+      "iluminacion": 256,
+      "fecha": "2026-11-26T13:40:07.757Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 53.3,
+      "iluminacion": 619,
+      "fecha": "2026-11-26T13:40:07.772Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19,
+      "humedad": 32.4,
+      "iluminacion": 606,
+      "fecha": "2026-11-26T13:40:17.739Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.3,
+      "humedad": 31.3,
+      "iluminacion": 261,
+      "fecha": "2026-11-26T13:40:17.746Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.7,
+      "humedad": 54.5,
+      "iluminacion": 605,
+      "fecha": "2026-11-26T13:40:17.754Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19,
+      "humedad": 34.4,
+      "iluminacion": 621,
+      "fecha": "2026-11-26T13:40:27.744Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 33,
+      "iluminacion": 268,
+      "fecha": "2026-11-26T13:40:27.752Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30.1,
+      "humedad": 55.7,
+      "iluminacion": 624,
+      "fecha": "2026-11-26T13:40:27.756Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.6,
+      "humedad": 33.2,
+      "iluminacion": 616,
+      "fecha": "2026-11-26T13:40:37.748Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.6,
+      "humedad": 33.1,
+      "iluminacion": 281,
+      "fecha": "2026-11-26T13:40:37.758Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 30,
+      "humedad": 54.1,
+      "iluminacion": 635,
+      "fecha": "2026-11-26T13:40:37.767Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.4,
+      "humedad": 32.5,
+      "iluminacion": 612,
+      "fecha": "2026-11-26T13:40:47.758Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.4,
+      "humedad": 33,
+      "iluminacion": 267,
+      "fecha": "2026-11-26T13:40:47.768Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 55.3,
+      "iluminacion": 642,
+      "fecha": "2026-11-26T13:40:47.777Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.4,
+      "humedad": 33.7,
+      "iluminacion": 615,
+      "fecha": "2026-11-26T13:40:57.765Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.4,
+      "humedad": 33.4,
+      "iluminacion": 251,
+      "fecha": "2026-11-26T13:40:57.770Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.6,
+      "humedad": 55.2,
+      "iluminacion": 662,
+      "fecha": "2026-11-26T13:40:57.776Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.6,
+      "humedad": 32.3,
+      "iluminacion": 634,
+      "fecha": "2026-11-26T13:41:07.777Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 34.9,
+      "iluminacion": 251,
+      "fecha": "2026-11-26T13:41:07.786Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.4,
+      "humedad": 54.7,
+      "iluminacion": 683,
+      "fecha": "2026-11-26T13:41:07.794Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 32.8,
+      "iluminacion": 623,
+      "fecha": "2026-11-26T13:41:17.781Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 35.8,
+      "iluminacion": 230,
+      "fecha": "2026-11-26T13:41:17.797Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 54.6,
+      "iluminacion": 663,
+      "fecha": "2026-11-26T13:41:17.810Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.8,
+      "humedad": 33.7,
+      "iluminacion": 608,
+      "fecha": "2026-11-26T13:41:27.789Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 36.4,
+      "iluminacion": 213,
+      "fecha": "2026-11-26T13:41:27.795Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 29.1,
+      "humedad": 55.6,
+      "iluminacion": 671,
+      "fecha": "2026-11-26T13:41:27.801Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.7,
+      "humedad": 33.2,
+      "iluminacion": 602,
+      "fecha": "2026-11-26T13:41:37.801Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.2,
+      "humedad": 37.3,
+      "iluminacion": 211,
+      "fecha": "2026-11-26T13:41:37.810Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 57.2,
+      "iluminacion": 661,
+      "fecha": "2026-11-26T13:41:37.819Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.4,
+      "humedad": 31.5,
+      "iluminacion": 581,
+      "fecha": "2026-11-26T13:41:47.803Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 36.6,
+      "iluminacion": 236,
+      "fecha": "2026-11-26T13:41:47.815Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.5,
+      "humedad": 55.6,
+      "iluminacion": 643,
+      "fecha": "2026-11-26T13:41:47.832Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.8,
+      "humedad": 32.4,
+      "iluminacion": 584,
+      "fecha": "2026-11-26T13:41:57.804Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 35.2,
+      "iluminacion": 213,
+      "fecha": "2026-11-26T13:41:57.817Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 57.4,
+      "iluminacion": 652,
+      "fecha": "2026-11-26T13:41:57.829Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.6,
+      "humedad": 32.6,
+      "iluminacion": 598,
+      "fecha": "2026-11-26T13:42:07.810Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 34.9,
+      "iluminacion": 208,
+      "fecha": "2026-11-26T13:42:07.827Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.6,
+      "humedad": 55.8,
+      "iluminacion": 661,
+      "fecha": "2026-11-26T13:42:07.845Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.8,
+      "humedad": 32.3,
+      "iluminacion": 594,
+      "fecha": "2026-11-26T13:42:17.823Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 34.2,
+      "iluminacion": 201,
+      "fecha": "2026-11-26T13:42:17.837Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.8,
+      "humedad": 57.8,
+      "iluminacion": 680,
+      "fecha": "2026-11-26T13:42:17.859Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.6,
+      "humedad": 30.7,
+      "iluminacion": 590,
+      "fecha": "2026-11-26T13:42:27.836Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.4,
+      "humedad": 34.2,
+      "iluminacion": 220,
+      "fecha": "2026-11-26T13:42:27.846Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.7,
+      "humedad": 59,
+      "iluminacion": 685,
+      "fecha": "2026-11-26T13:42:27.853Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 32.4,
+      "iluminacion": 588,
+      "fecha": "2026-11-26T13:42:37.846Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.5,
+      "humedad": 35.3,
+      "iluminacion": 214,
+      "fecha": "2026-11-26T13:42:37.860Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 60.4,
+      "iluminacion": 694,
+      "fecha": "2026-11-26T13:42:37.869Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.6,
+      "humedad": 32.3,
+      "iluminacion": 574,
+      "fecha": "2026-11-26T13:42:47.855Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.5,
+      "humedad": 33.9,
+      "iluminacion": 200,
+      "fecha": "2026-11-26T13:42:47.862Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28,
+      "humedad": 62,
+      "iluminacion": 671,
+      "fecha": "2026-11-26T13:42:47.870Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 32.2,
+      "iluminacion": 565,
+      "fecha": "2026-11-26T13:42:57.855Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.8,
+      "humedad": 34.8,
+      "iluminacion": 207,
+      "fecha": "2026-11-26T13:42:57.864Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 61.9,
+      "iluminacion": 665,
+      "fecha": "2026-11-26T13:42:57.871Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 33.6,
+      "iluminacion": 554,
+      "fecha": "2026-11-26T13:43:07.856Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 36.4,
+      "iluminacion": 209,
+      "fecha": "2026-11-26T13:43:07.863Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 60.9,
+      "iluminacion": 645,
+      "fecha": "2026-11-26T13:43:07.873Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.4,
+      "humedad": 32.2,
+      "iluminacion": 578,
+      "fecha": "2026-11-26T13:43:17.871Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 25.9,
+      "humedad": 34.7,
+      "iluminacion": 224,
+      "fecha": "2026-11-26T13:43:17.889Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.4,
+      "humedad": 62,
+      "iluminacion": 627,
+      "fecha": "2026-11-26T13:43:17.903Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.5,
+      "humedad": 31.7,
+      "iluminacion": 592,
+      "fecha": "2026-11-26T13:43:27.874Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.5,
+      "humedad": 32.1,
+      "iluminacion": 601,
+      "fecha": "2026-11-26T13:43:37.882Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.1,
+      "humedad": 33.9,
+      "iluminacion": 203,
+      "fecha": "2026-11-26T13:43:37.887Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.3,
+      "humedad": 63.2,
+      "iluminacion": 606,
+      "fecha": "2026-11-26T13:43:37.896Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 31.1,
+      "iluminacion": 597,
+      "fecha": "2026-11-26T13:43:47.888Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.5,
+      "humedad": 34.1,
+      "iluminacion": 189,
+      "fecha": "2026-11-26T13:43:47.899Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 26.9,
+      "humedad": 61.3,
+      "iluminacion": 615,
+      "fecha": "2026-11-26T13:43:47.906Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 30.3,
+      "iluminacion": 610,
+      "fecha": "2026-11-26T13:43:57.896Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.7,
+      "humedad": 32.8,
+      "iluminacion": 186,
+      "fecha": "2026-11-26T13:43:57.904Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27,
+      "humedad": 63,
+      "iluminacion": 630,
+      "fecha": "2026-11-26T13:43:57.912Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19,
+      "humedad": 32,
+      "iluminacion": 620,
+      "fecha": "2026-11-26T13:44:07.902Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.8,
+      "humedad": 34.7,
+      "iluminacion": 167,
+      "fecha": "2026-11-26T13:44:07.908Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.3,
+      "humedad": 61.1,
+      "iluminacion": 653,
+      "fecha": "2026-11-26T13:44:07.914Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 32.7,
+      "iluminacion": 614,
+      "fecha": "2026-11-26T13:44:17.915Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.1,
+      "humedad": 36.4,
+      "iluminacion": 166,
+      "fecha": "2026-11-26T13:44:17.924Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 59.5,
+      "iluminacion": 656,
+      "fecha": "2026-11-26T13:44:17.933Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.6,
+      "humedad": 32.5,
+      "iluminacion": 626,
+      "fecha": "2026-11-26T13:44:27.916Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.9,
+      "humedad": 37.6,
+      "iluminacion": 149,
+      "fecha": "2026-11-26T13:44:27.923Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 61.1,
+      "iluminacion": 666,
+      "fecha": "2026-11-26T13:44:27.932Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 33.5,
+      "iluminacion": 642,
+      "fecha": "2026-11-26T13:44:37.919Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.1,
+      "humedad": 39,
+      "iluminacion": 130,
+      "fecha": "2026-11-26T13:44:37.930Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.7,
+      "humedad": 32.6,
+      "iluminacion": 658,
+      "fecha": "2026-11-26T13:44:47.925Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27,
+      "humedad": 40.1,
+      "iluminacion": 136,
+      "fecha": "2026-11-26T13:44:47.935Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 62.5,
+      "iluminacion": 663,
+      "fecha": "2026-11-26T13:44:47.947Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.5,
+      "humedad": 33.2,
+      "iluminacion": 659,
+      "fecha": "2026-11-26T13:44:57.930Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 41.9,
+      "iluminacion": 139,
+      "fecha": "2026-11-26T13:44:57.939Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.5,
+      "humedad": 64.3,
+      "iluminacion": 669,
+      "fecha": "2026-11-26T13:44:57.948Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.7,
+      "humedad": 34.8,
+      "iluminacion": 651,
+      "fecha": "2026-11-26T13:45:07.930Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.5,
+      "humedad": 42.6,
+      "iluminacion": 145,
+      "fecha": "2026-11-26T13:45:07.940Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.8,
+      "humedad": 64.4,
+      "iluminacion": 689,
+      "fecha": "2026-11-26T13:45:07.948Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.8,
+      "humedad": 34.7,
+      "iluminacion": 652,
+      "fecha": "2026-11-26T13:45:17.947Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.4,
+      "humedad": 42.4,
+      "iluminacion": 147,
+      "fecha": "2026-11-26T13:45:17.956Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 66,
+      "iluminacion": 665,
+      "fecha": "2026-11-26T13:45:17.964Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.2,
+      "humedad": 35.8,
+      "iluminacion": 663,
+      "fecha": "2026-11-26T13:45:27.959Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.3,
+      "humedad": 41.8,
+      "iluminacion": 148,
+      "fecha": "2026-11-26T13:45:27.967Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 68,
+      "iluminacion": 655,
+      "fecha": "2026-11-26T13:45:27.974Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.6,
+      "humedad": 37.1,
+      "iluminacion": 641,
+      "fecha": "2026-11-26T13:45:37.968Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 41.8,
+      "iluminacion": 129,
+      "fecha": "2026-11-26T13:45:37.976Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.6,
+      "humedad": 68.7,
+      "iluminacion": 648,
+      "fecha": "2026-11-26T13:45:37.984Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 20,
+      "humedad": 38.1,
+      "iluminacion": 665,
+      "fecha": "2026-11-26T13:45:47.982Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27,
+      "humedad": 40.4,
+      "iluminacion": 152,
+      "fecha": "2026-11-26T13:45:47.990Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.7,
+      "humedad": 69,
+      "iluminacion": 652,
+      "fecha": "2026-11-26T13:45:47.999Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.7,
+      "humedad": 37,
+      "iluminacion": 645,
+      "fecha": "2026-11-26T13:45:57.986Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.9,
+      "humedad": 41,
+      "iluminacion": 168,
+      "fecha": "2026-11-26T13:45:57.995Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 27.9,
+      "humedad": 69.8,
+      "iluminacion": 636,
+      "fecha": "2026-11-26T13:45:58.004Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.4,
+      "humedad": 37.5,
+      "iluminacion": 630,
+      "fecha": "2026-11-26T13:46:07.994Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.8,
+      "humedad": 42.1,
+      "iluminacion": 152,
+      "fecha": "2026-11-26T13:46:08.007Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.2,
+      "humedad": 70.9,
+      "iluminacion": 626,
+      "fecha": "2026-11-26T13:46:08.014Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.2,
+      "humedad": 36.4,
+      "iluminacion": 618,
+      "fecha": "2026-11-26T13:46:18.008Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.7,
+      "humedad": 43.2,
+      "iluminacion": 143,
+      "fecha": "2026-11-26T13:46:18.017Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 70.6,
+      "iluminacion": 616,
+      "fecha": "2026-11-26T13:46:18.024Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19,
+      "humedad": 35.7,
+      "iluminacion": 640,
+      "fecha": "2026-11-26T13:46:28.017Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27,
+      "humedad": 42,
+      "iluminacion": 143,
+      "fecha": "2026-11-26T13:46:28.026Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.3,
+      "humedad": 69.6,
+      "iluminacion": 627,
+      "fecha": "2026-11-26T13:46:28.034Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 34.5,
+      "iluminacion": 640,
+      "fecha": "2026-11-26T13:46:38.017Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 26.8,
+      "humedad": 40.6,
+      "iluminacion": 140,
+      "fecha": "2026-11-26T13:46:38.025Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28,
+      "humedad": 68.7,
+      "iluminacion": 637,
+      "fecha": "2026-11-26T13:46:38.034Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19.1,
+      "humedad": 36,
+      "iluminacion": 619,
+      "fecha": "2026-11-26T13:46:48.033Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27,
+      "humedad": 39.5,
+      "iluminacion": 152,
+      "fecha": "2026-11-26T13:46:48.040Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28,
+      "humedad": 66.9,
+      "iluminacion": 621,
+      "fecha": "2026-11-26T13:46:48.047Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.8,
+      "humedad": 37.7,
+      "iluminacion": 635,
+      "fecha": "2026-11-26T13:46:58.047Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 38.9,
+      "iluminacion": 139,
+      "fecha": "2026-11-26T13:46:58.094Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.2,
+      "humedad": 67.8,
+      "iluminacion": 621,
+      "fecha": "2026-11-26T13:46:58.101Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 19,
+      "humedad": 38.2,
+      "iluminacion": 644,
+      "fecha": "2026-11-26T13:47:08.061Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27,
+      "humedad": 39.2,
+      "iluminacion": 149,
+      "fecha": "2026-11-26T13:47:08.068Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.5,
+      "humedad": 67.7,
+      "iluminacion": 623,
+      "fecha": "2026-11-26T13:47:08.074Z"
+    },
+    {
+      "zona": "C",
+      "temperatura": 18.9,
+      "humedad": 37.1,
+      "iluminacion": 658,
+      "fecha": "2026-11-26T13:47:18.064Z"
+    },
+    {
+      "zona": "S1",
+      "temperatura": 27.2,
+      "humedad": 40.2,
+      "iluminacion": 170,
+      "fecha": "2026-11-26T13:47:18.074Z"
+    },
+    {
+      "zona": "S2",
+      "temperatura": 28.2,
+      "humedad": 67.9,
+      "iluminacion": 625,
+      "fecha": "2026-11-26T13:47:18.087Z"
     }
   ]
 }

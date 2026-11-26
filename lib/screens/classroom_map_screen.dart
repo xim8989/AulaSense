@@ -1,4 +1,3 @@
-
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -34,8 +33,7 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
   bool cargando = true;
   String? error;
 
-  // Ubicación de los íconos originales en la imagen.
-  // Coordenadas proporcionales al ancho y alto del mapa.
+  // Ubicación de los sensores en el mapa.
   final Map<String, Offset> posiciones = {
     'S1': const Offset(0.50, 0.12),
     'S2': const Offset(0.20, 0.52),
@@ -53,8 +51,9 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
 
     cargarMediciones();
 
+    // ACTUALIZACIÓN AUTOMÁTICA CADA 10 SEGUNDOS
     _temporizador = Timer.periodic(
-      const Duration(seconds: 30),
+      const Duration(seconds: 10),
       (_) => cargarMediciones(),
     );
   }
@@ -227,7 +226,7 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
       child: Stack(
         alignment: Alignment.center,
         children: [
-          // Fondo que tapa el ícono original del PNG.
+          // Fondo del sensor.
           Container(
             width: tamano * 0.94,
             height: tamano * 0.94,
@@ -322,122 +321,125 @@ class _ClassroomMapScreenState extends State<ClassroomMapScreen>
   Widget mapa3D() {
     return LayoutBuilder(
       builder: (context, constraints) {
-        final ancho = constraints.maxWidth;
+        // Limita el mapa para que no ocupe toda la pantalla.
+        final ancho = math.min(constraints.maxWidth, 800.0);
 
         const proporcion = 1199 / 645;
         final alto = ancho / proporcion;
 
-        return Container(
-          width: ancho,
-          height: alto,
-          decoration: BoxDecoration(
-            color: tarjeta,
-            borderRadius: BorderRadius.circular(18),
-            border: Border.all(
-              color: moradoClaro.withValues(alpha: 0.4),
+        return Center(
+          child: Container(
+            width: ancho,
+            height: alto,
+            decoration: BoxDecoration(
+              color: tarjeta,
+              borderRadius: BorderRadius.circular(18),
+              border: Border.all(
+                color: moradoClaro.withValues(alpha: 0.4),
+              ),
             ),
-          ),
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(17),
-            child: Stack(
-              children: [
-                // Imagen 3D del edificio.
-                Positioned.fill(
-                  child: Image.asset(
-                    'assets/images/aulasense_edificio_solo.png',
-                    fit: BoxFit.fill,
-                    errorBuilder: (context, error, stackTrace) {
-                      return Container(
-                        color: tarjeta,
-                        alignment: Alignment.center,
-                        child: const Text(
-                          'No se encontró la imagen 3D.\n'
-                          'Revisa assets/images.',
-                          textAlign: TextAlign.center,
-                          style: TextStyle(color: Colors.white),
-                        ),
-                      );
-                    },
-                  ),
-                ),
-
-                // Primer piso: pendiente de imagen propia.
-                if (pisoSeleccionado == 1)
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(17),
+              child: Stack(
+                children: [
+                  // Imagen 3D del edificio.
                   Positioned.fill(
-                    child: Container(
-                      color: fondo.withValues(alpha: 0.80),
-                      child: Center(
-                        child: Container(
-                          padding: const EdgeInsets.all(20),
-                          decoration: BoxDecoration(
-                            color: tarjeta,
-                            borderRadius: BorderRadius.circular(15),
+                    child: Image.asset(
+                      'assets/images/aulasense_edificio_solo.png',
+                      fit: BoxFit.fill,
+                      errorBuilder: (context, error, stackTrace) {
+                        return Container(
+                          color: tarjeta,
+                          alignment: Alignment.center,
+                          child: const Text(
+                            'No se encontró la imagen 3D.\n'
+                            'Revisa assets/images.',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(color: Colors.white),
                           ),
-                          child: const Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Icon(
-                                Icons.apartment,
-                                color: moradoClaro,
-                                size: 40,
-                              ),
-                              SizedBox(height: 12),
-                              Text(
-                                'Primer piso',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 22,
-                                  fontWeight: FontWeight.bold,
+                        );
+                      },
+                    ),
+                  ),
+
+                  // Primer piso.
+                  if (pisoSeleccionado == 1)
+                    Positioned.fill(
+                      child: Container(
+                        color: fondo.withValues(alpha: 0.80),
+                        child: Center(
+                          child: Container(
+                            padding: const EdgeInsets.all(20),
+                            decoration: BoxDecoration(
+                              color: tarjeta,
+                              borderRadius: BorderRadius.circular(15),
+                            ),
+                            child: const Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(
+                                  Icons.apartment,
+                                  color: moradoClaro,
+                                  size: 40,
                                 ),
-                              ),
-                              SizedBox(height: 8),
-                              Text(
-                                'Vista 3D del primer piso pendiente.\n'
-                                'Los sensores actuales están arriba.',
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                  color: Colors.white70,
+                                SizedBox(height: 12),
+                                Text(
+                                  'Primer piso',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 22,
+                                    fontWeight: FontWeight.bold,
+                                  ),
                                 ),
-                              ),
-                            ],
+                                SizedBox(height: 8),
+                                Text(
+                                  'Vista 3D del primer piso pendiente.\n'
+                                  'Los sensores actuales están arriba.',
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                    color: Colors.white70,
+                                  ),
+                                ),
+                              ],
+                            ),
                           ),
                         ),
                       ),
                     ),
-                  ),
 
-                // Sensores interactivos del segundo piso.
-                if (pisoSeleccionado == 2)
-                  ...posiciones.entries.map((entrada) {
-                    final codigo = entrada.key;
-                    final posicion = entrada.value;
+                  // Sensores interactivos del segundo piso.
+                  if (pisoSeleccionado == 2)
+                    ...posiciones.entries.map((entrada) {
+                      final codigo = entrada.key;
+                      final posicion = entrada.value;
 
-                    // Tamaño proporcional a la imagen.
-                    final tamano = math.max(44.0, ancho * 0.105);
+                      // Tamaño proporcional al mapa.
+                      final tamano = math.max(44.0, ancho * 0.105);
 
-                    return Positioned(
-                      left: posicion.dx * ancho - tamano / 2,
-                      top: posicion.dy * alto - tamano / 2,
-                      child: GestureDetector(
-                        behavior: HitTestBehavior.opaque,
-                        onTap: () => abrirDetalles(codigo),
-                        child: MouseRegion(
-                          cursor: SystemMouseCursors.click,
-                          child: AnimatedBuilder(
-                            animation: _animacion,
-                            builder: (context, child) {
-                              return sensorAnimado(
-                                codigo,
-                                _animacion.value,
-                                tamano,
-                              );
-                            },
+                      return Positioned(
+                        left: posicion.dx * ancho - tamano / 2,
+                        top: posicion.dy * alto - tamano / 2,
+                        child: GestureDetector(
+                          behavior: HitTestBehavior.opaque,
+                          onTap: () => abrirDetalles(codigo),
+                          child: MouseRegion(
+                            cursor: SystemMouseCursors.click,
+                            child: AnimatedBuilder(
+                              animation: _animacion,
+                              builder: (context, child) {
+                                return sensorAnimado(
+                                  codigo,
+                                  _animacion.value,
+                                  tamano,
+                                );
+                              },
+                            ),
                           ),
                         ),
-                      ),
-                    );
-                  }),
-              ],
+                      );
+                    }),
+                ],
+              ),
             ),
           ),
         );

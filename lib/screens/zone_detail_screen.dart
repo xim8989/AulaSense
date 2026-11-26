@@ -1,3 +1,4 @@
+
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -62,9 +63,9 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
     cargarMedicion();
     cargarHistorial();
 
-    // Consultar nuevas mediciones cada 30 segundos
+    // Consultar nuevas mediciones cada 10 segundos
     temporizador = Timer.periodic(
-      const Duration(seconds: 30),
+      const Duration(seconds: 10),
       (timer) {
         if (!actualizando) {
           cargarMedicion();
@@ -553,16 +554,23 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
                     fontWeight: FontWeight.bold,
                   ),
                 ),
+
                 const SizedBox(height: 12),
+
                 Text(
                   'Zona ${widget.codigo} · ${historial.length} registros guardados',
                   style: const TextStyle(color: Colors.white70),
                 ),
+
                 const SizedBox(height: 16),
+
                 if (cargandoHistorial)
                   const Center(
-                    child: CircularProgressIndicator(color: moradoClaro),
+                    child: CircularProgressIndicator(
+                      color: moradoClaro,
+                    ),
                   )
+
                 else if (errorHistorial != null)
                   Container(
                     width: double.infinity,
@@ -573,9 +581,12 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
                     ),
                     child: Text(
                       'No se pudo consultar el historial.\n$errorHistorial',
-                      style: const TextStyle(color: Colors.orangeAccent),
+                      style: const TextStyle(
+                        color: Colors.orangeAccent,
+                      ),
                     ),
                   )
+
                 else if (historial.length < 2)
                   Container(
                     width: double.infinity,
@@ -592,6 +603,7 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
                       style: TextStyle(color: Colors.white70),
                     ),
                   )
+
                 else ...[
                   graficaHistorial(
                     titulo: 'Temperatura',
@@ -599,14 +611,18 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
                     color: Colors.redAccent,
                     valores: historial.map((e) => e.temperatura).toList(),
                   ),
+
                   const SizedBox(height: 16),
+
                   graficaHistorial(
                     titulo: 'Humedad',
                     unidad: '%',
                     color: Colors.lightBlueAccent,
                     valores: historial.map((e) => e.humedad).toList(),
                   ),
+
                   const SizedBox(height: 16),
+
                   graficaHistorial(
                     titulo: 'Iluminación',
                     unidad: 'lectura relativa',
@@ -614,6 +630,7 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
                     valores: historial.map((e) => e.iluminacion).toList(),
                   ),
                 ],
+
                 const SizedBox(height: 30),
 
                 // =====================================
@@ -674,9 +691,9 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
                         SensorService.modoDemostracion
                             ? 'Las mediciones mostradas son simuladas. '
                               'La pantalla consulta SensorService '
-                              'automáticamente cada 30 segundos.'
+                              'automáticamente cada 10 segundos.'
                             : 'La aplicación consulta el backend '
-                              'cada 30 segundos. El estado real '
+                              'cada 10 segundos. El estado real '
                               'del Photon se verificará mediante '
                               'Particle Cloud.',
                         style: const TextStyle(
@@ -782,32 +799,50 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
               fontWeight: FontWeight.bold,
             ),
           ),
+
           const SizedBox(height: 6),
+
           Text(
             'Mín: ${minimo.toStringAsFixed(1)}  ·  '
             'Máx: ${maximo.toStringAsFixed(1)}  ·  '
             'Actual: ${valores.last.toStringAsFixed(1)}',
-            style: const TextStyle(color: Colors.white70, fontSize: 12),
+            style: const TextStyle(
+              color: Colors.white70,
+              fontSize: 12,
+            ),
           ),
+
           const SizedBox(height: 18),
+
           SizedBox(
             height: 160,
             width: double.infinity,
             child: CustomPaint(
-              painter: _HistorialPainter(valores: valores, color: color),
+              painter: _HistorialPainter(
+                valores: valores,
+                color: color,
+              ),
             ),
           ),
+
           const SizedBox(height: 8),
+
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text(
                 formatearFecha(historial.first.fecha),
-                style: const TextStyle(color: Colors.white54, fontSize: 10),
+                style: const TextStyle(
+                  color: Colors.white54,
+                  fontSize: 10,
+                ),
               ),
               Text(
                 formatearFecha(historial.last.fecha),
-                style: const TextStyle(color: Colors.white54, fontSize: 10),
+                style: const TextStyle(
+                  color: Colors.white54,
+                  fontSize: 10,
+                ),
               ),
             ],
           ),
@@ -893,23 +928,36 @@ class _ZoneDetailScreenState extends State<ZoneDetailScreen> {
     );
   }
 }
-// Gráfica de líneas sin dependencias adicionales.
+
+// =====================================
+// GRÁFICA DE LÍNEAS
+// =====================================
 class _HistorialPainter extends CustomPainter {
   final List<double> valores;
   final Color color;
 
-  const _HistorialPainter({required this.valores, required this.color});
+  const _HistorialPainter({
+    required this.valores,
+    required this.color,
+  });
 
   @override
   void paint(Canvas canvas, Size size) {
-    if (valores.length < 2 || size.width <= 0 || size.height <= 0) return;
+    if (valores.length < 2 || size.width <= 0 || size.height <= 0) {
+      return;
+    }
 
     final guia = Paint()
       ..color = Colors.white.withAlpha(25)
       ..strokeWidth = 1;
+
     for (var i = 0; i <= 4; i++) {
       final y = size.height * i / 4;
-      canvas.drawLine(Offset(0, y), Offset(size.width, y), guia);
+      canvas.drawLine(
+        Offset(0, y),
+        Offset(size.width, y),
+        guia,
+      );
     }
 
     final minimo = valores.reduce((a, b) => a < b ? a : b);
@@ -928,9 +976,11 @@ class _HistorialPainter extends CustomPainter {
     }
 
     final linea = Path()..moveTo(puntos.first.dx, puntos.first.dy);
+
     for (final punto in puntos.skip(1)) {
       linea.lineTo(punto.dx, punto.dy);
     }
+
     canvas.drawPath(
       linea,
       Paint()
@@ -940,8 +990,13 @@ class _HistorialPainter extends CustomPainter {
         ..strokeCap = StrokeCap.round
         ..strokeJoin = StrokeJoin.round,
     );
+
     for (final punto in puntos) {
-      canvas.drawCircle(punto, 3, Paint()..color = color);
+      canvas.drawCircle(
+        punto,
+        3,
+        Paint()..color = color,
+      );
     }
   }
 

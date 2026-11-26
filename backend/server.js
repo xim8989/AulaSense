@@ -1,12 +1,4 @@
 
-//
-// ==========================================
-// AULASENSE - BACKEND NODE.JS
-// CON RECOMENDACIONES PERSONALIZADAS
-// ==========================================
-//
-
-// LIBRERÍAS
 const express = require('express');
 const cors = require('cors');
 const fs = require('fs');
@@ -14,37 +6,25 @@ const path = require('path');
 
 require('dotenv').config();
 
-// MOTOR DE RECOMENDACIONES
 const { analizarAmbiente } = require('./recomendaciones');
 
 // ==========================================
-// CONFIGURACIÓN DEL SERVIDOR
+// CONFIGURACIÓN
 // ==========================================
 
 const app = express();
-
 app.use(cors());
 app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
 
-// ==========================================
-// ARCHIVO DEL HISTORIAL
-// ==========================================
-
 const carpetaDatos = path.join(__dirname, 'data');
+const archivoMediciones = path.join(carpetaDatos, 'mediciones.json');
 
-const archivoMediciones = path.join(
-  carpetaDatos,
-  'mediciones.json'
-);
-
-// Crear carpeta si no existe
 if (!fs.existsSync(carpetaDatos)) {
   fs.mkdirSync(carpetaDatos, { recursive: true });
 }
 
-// Crear archivo si no existe
 if (!fs.existsSync(archivoMediciones)) {
   fs.writeFileSync(
     archivoMediciones,
@@ -58,17 +38,11 @@ if (!fs.existsSync(archivoMediciones)) {
 // ==========================================
 
 function leerHistorial() {
-  const contenido = fs.readFileSync(
-    archivoMediciones,
-    'utf8'
-  );
-
+  const contenido = fs.readFileSync(archivoMediciones, 'utf8');
   const datos = JSON.parse(contenido);
 
   if (!datos || !Array.isArray(datos.mediciones)) {
-    throw new Error(
-      'El archivo de historial no tiene un formato válido.'
-    );
+    throw new Error('El archivo de historial no tiene un formato válido.');
   }
 
   return datos.mediciones;
@@ -83,14 +57,11 @@ function guardarHistorial(historial) {
     'utf8'
   );
 
-  fs.renameSync(
-    archivoTemporal,
-    archivoMediciones
-  );
+  fs.renameSync(archivoTemporal, archivoMediciones);
 }
 
 // ==========================================
-// MEDICIONES DE DEMOSTRACIÓN
+// MEDICIONES ACTUALES
 // ==========================================
 
 let mediciones = {
@@ -100,14 +71,12 @@ let mediciones = {
     iluminacion: 320,
     fecha: null
   },
-
   S1: {
     temperatura: 23.5,
     humedad: 48,
     iluminacion: 210,
     fecha: null
   },
-
   S2: {
     temperatura: 25.0,
     humedad: 55,
@@ -124,9 +93,7 @@ try {
   const historialGuardado = leerHistorial();
 
   for (const registro of historialGuardado) {
-    const zona = String(
-      registro.zona || ''
-    ).toUpperCase();
+    const zona = String(registro.zona || '').toUpperCase();
 
     if (
       Object.prototype.hasOwnProperty.call(mediciones, zona) &&
@@ -143,17 +110,73 @@ try {
     }
   }
 
-  console.log(
-    `Historial cargado: ${historialGuardado.length} mediciones.`
-  );
-
+  console.log(`Historial cargado: ${historialGuardado.length} mediciones.`);
 } catch (error) {
-  console.error(
-    'No se pudo cargar el historial:',
-    error.message
-  );
-
+  console.error('No se pudo cargar el historial:', error.message);
   process.exit(1);
+}
+
+// ==========================================
+// SIMULACIÓN AUTOMÁTICA DE DEMOSTRACIÓN
+// ==========================================
+
+function variar(valor, variacion, minimo, maximo, decimales = 1) {
+  const cambio = (Math.random() * 2 - 1) * variacion;
+  const nuevoValor = valor + cambio;
+
+  return Number(
+    Math.min(maximo, Math.max(minimo, nuevoValor)).toFixed(decimales)
+  );
+}
+
+function generarMedicionSimulada(zona) {
+  const actual = mediciones[zona];
+
+  return {
+    zona,
+    temperatura: variar(actual.temperatura, 0.4, 18, 35, 1),
+    humedad: variar(actual.humedad, 2, 20, 80, 1),
+    iluminacion: variar(actual.iluminacion, 25, 50, 1000, 0),
+    fecha: new Date().toISOString()
+  };
+}
+
+function guardarMedicionSimulada(nuevaMedicion) {
+  const historial = leerHistorial();
+
+  historial.push(nuevaMedicion);
+
+  // Conservar máximo 5000 registros
+  const historialLimitado = historial.slice(-5000);
+
+  guardarHistorial(historialLimitado);
+
+  mediciones[nuevaMedicion.zona] = {
+    temperatura: nuevaMedicion.temperatura,
+    humedad: nuevaMedicion.humedad,
+    iluminacion: nuevaMedicion.iluminacion,
+    fecha: nuevaMedicion.fecha
+  };
+}
+
+const SIMULACION_ACTIVA = true;
+
+if (SIMULACION_ACTIVA) {
+  setInterval(() => {
+    try {
+      for (const zona of Object.keys(mediciones)) {
+        const nuevaMedicion = generarMedicionSimulada(zona);
+
+        guardarMedicionSimulada(nuevaMedicion);
+
+        console.log('Medición simulada:', nuevaMedicion);
+      }
+    } catch (error) {
+      console.error('Error en la simulación:', error.message);
+    }
+  }, 10000);
+
+  console.log('Simulación automática activada cada 10 segundos.');
 }
 
 // ==========================================
@@ -165,7 +188,8 @@ app.get('/', (req, res) => {
     aplicacion: 'AulaSense',
     mensaje: 'Backend funcionando correctamente',
     estado: 'activo',
-    recomendaciones: 'habilitadas'
+    recomendaciones: 'habilitadas',
+    simulacion: SIMULACION_ACTIVA
   });
 });
 
@@ -175,7 +199,7 @@ app.get('/', (req, res) => {
 
 app.get('/api/mediciones', (req, res) => {
   res.json({
-    modo: 'demostracion',
+    modo: SIMULACION_ACTIVA ? 'simulacion' : 'real',
     zonas: mediciones
   });
 });
@@ -192,7 +216,6 @@ app.get('/api/historial', (req, res) => {
       total: historial.length,
       mediciones: historial
     });
-
   } catch (error) {
     console.error(error);
 
@@ -207,13 +230,9 @@ app.get('/api/historial', (req, res) => {
 // ==========================================
 
 app.get('/api/historial/:zona', (req, res) => {
-  const zona = String(
-    req.params.zona
-  ).toUpperCase();
+  const zona = String(req.params.zona).toUpperCase();
 
-  if (
-    !Object.prototype.hasOwnProperty.call(mediciones, zona)
-  ) {
+  if (!Object.prototype.hasOwnProperty.call(mediciones, zona)) {
     return res.status(404).json({
       error: 'Zona no encontrada.'
     });
@@ -223,8 +242,7 @@ app.get('/api/historial/:zona', (req, res) => {
     const historial = leerHistorial();
 
     const historialZona = historial.filter(
-      (registro) =>
-        String(registro.zona || '').toUpperCase() === zona
+      (registro) => String(registro.zona || '').toUpperCase() === zona
     );
 
     res.json({
@@ -232,7 +250,6 @@ app.get('/api/historial/:zona', (req, res) => {
       total: historialZona.length,
       mediciones: historialZona
     });
-
   } catch (error) {
     console.error(error);
 
@@ -247,13 +264,9 @@ app.get('/api/historial/:zona', (req, res) => {
 // ==========================================
 
 app.get('/api/mediciones/:zona', (req, res) => {
-  const zona = String(
-    req.params.zona
-  ).toUpperCase();
+  const zona = String(req.params.zona).toUpperCase();
 
-  if (
-    !Object.prototype.hasOwnProperty.call(mediciones, zona)
-  ) {
+  if (!Object.prototype.hasOwnProperty.call(mediciones, zona)) {
     return res.status(404).json({
       error: 'Zona no encontrada'
     });
@@ -269,9 +282,6 @@ app.get('/api/mediciones/:zona', (req, res) => {
 // RECIBIR Y GUARDAR MEDICIONES
 // ==========================================
 
-// En el futuro, esta ruta podrá recibir
-// mediciones provenientes del Particle Photon.
-
 app.post('/api/mediciones', (req, res) => {
   const {
     zona,
@@ -280,20 +290,14 @@ app.post('/api/mediciones', (req, res) => {
     iluminacion
   } = req.body || {};
 
-  const codigo = String(
-    zona || ''
-  ).toUpperCase();
+  const codigo = String(zona || '').toUpperCase();
 
-  // Validar zona
-  if (
-    !Object.prototype.hasOwnProperty.call(mediciones, codigo)
-  ) {
+  if (!Object.prototype.hasOwnProperty.call(mediciones, codigo)) {
     return res.status(400).json({
       error: 'Zona no válida. Utiliza C, S1 o S2.'
     });
   }
 
-  // Validar valores
   if (
     typeof temperatura !== 'number' ||
     !Number.isFinite(temperatura) ||
@@ -303,12 +307,10 @@ app.post('/api/mediciones', (req, res) => {
     !Number.isFinite(iluminacion)
   ) {
     return res.status(400).json({
-      error:
-        'La temperatura, humedad e iluminación deben ser números válidos.'
+      error: 'La temperatura, humedad e iluminación deben ser números válidos.'
     });
   }
 
-  // Crear medición
   const nuevaMedicion = {
     zona: codigo,
     temperatura,
@@ -317,26 +319,20 @@ app.post('/api/mediciones', (req, res) => {
     fecha: new Date().toISOString()
   };
 
-  // Guardar en historial
   try {
     const historial = leerHistorial();
 
     historial.push(nuevaMedicion);
 
-    guardarHistorial(historial);
-
+    guardarHistorial(historial.slice(-5000));
   } catch (error) {
-    console.error(
-      'Error al guardar la medición:',
-      error.message
-    );
+    console.error('Error al guardar la medición:', error.message);
 
     return res.status(500).json({
       error: 'No se pudo guardar la medición.'
     });
   }
 
-  // Actualizar última medición
   mediciones[codigo] = {
     temperatura: nuevaMedicion.temperatura,
     humedad: nuevaMedicion.humedad,
@@ -344,10 +340,7 @@ app.post('/api/mediciones', (req, res) => {
     fecha: nuevaMedicion.fecha
   };
 
-  console.log(
-    'Nueva medición guardada:',
-    nuevaMedicion
-  );
+  console.log('Nueva medición recibida:', nuevaMedicion);
 
   res.json({
     mensaje: 'Medición recibida y guardada correctamente',
@@ -361,44 +354,31 @@ app.post('/api/mediciones', (req, res) => {
 // ==========================================
 
 app.get('/api/ia/recomendaciones/:zona', (req, res) => {
-  const zona = String(
-    req.params.zona
-  ).toUpperCase();
+  const zona = String(req.params.zona).toUpperCase();
 
-  // Validar que exista el salón
-  if (
-    !Object.prototype.hasOwnProperty.call(mediciones, zona)
-  ) {
+  if (!Object.prototype.hasOwnProperty.call(mediciones, zona)) {
     return res.status(404).json({
       error: 'Zona no encontrada. Utiliza C, S1 o S2.'
     });
   }
 
   try {
-    // Obtener medición actual
     const medicion = mediciones[zona];
 
-    // Obtener actividad seleccionada
     const actividad =
       typeof req.query.actividad === 'string'
         ? req.query.actividad
         : 'general';
 
-    // Generar recomendaciones personalizadas
     const resultado = analizarAmbiente(
       zona,
       medicion,
       actividad
     );
 
-    // Devolver análisis
     res.json(resultado);
-
   } catch (error) {
-    console.error(
-      'Error en el análisis inteligente:',
-      error.message
-    );
+    console.error('Error en el análisis inteligente:', error.message);
 
     res.status(500).json({
       error: 'No se pudo generar el análisis ambiental.'
@@ -414,7 +394,6 @@ app.get('/api/ia/recomendaciones', (req, res) => {
   try {
     const resultados = {};
 
-    // Una misma actividad para las tres zonas
     const actividad =
       typeof req.query.actividad === 'string'
         ? req.query.actividad
@@ -435,12 +414,8 @@ app.get('/api/ia/recomendaciones', (req, res) => {
       totalZonas: Object.keys(resultados).length,
       resultados
     });
-
   } catch (error) {
-    console.error(
-      'Error al analizar las zonas:',
-      error.message
-    );
+    console.error('Error al analizar las zonas:', error.message);
 
     res.status(500).json({
       error: 'No se pudieron generar las recomendaciones.'
