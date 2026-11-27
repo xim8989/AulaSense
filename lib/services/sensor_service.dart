@@ -1,3 +1,4 @@
+
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
@@ -13,10 +14,9 @@ class SensorService {
   // true = utilizar datos simulados
   static const bool modoDemostracion = false;
 
-  // Backend local de AulaSense.
-  // Funciona cuando Flutter se ejecuta en Edge
-  // y Node.js está en la misma computadora.
-  static const String baseUrl = 'http://localhost:3000';
+  // Backend publicado de AulaSense en Render.
+  static const String baseUrl =
+      'https://aulasense-ajof.onrender.com';
 
   // ==========================================
   // OBTENER LA ÚLTIMA MEDICIÓN DE UNA ZONA
